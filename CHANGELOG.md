@@ -1,0 +1,19 @@
+# Changelog
+
+## 2026-12-02 — Project continuity documentation
+- Added AGENTS.md, PROJECT_CONTEXT.md and PROJECT_STATUS.md.
+- Updated README to reflect browser-side Drive extraction and reviewed local import.
+- Documentation-only change; application behavior unchanged.
+
+## Recent application history (through 2026-12-02)
+- 14d584b: applied new Security+ and CNAB section logos.
+- bd833ce: renamed hub logo and switched branding by active section.
+- 4e406e5: added browser-side Drive document text extraction and explicit review before local import.
+- c010950: improved Drive API errors and reused prior OAuth consent without storing tokens.
+- 9c4161a: documented Cyber Knowledge Hub rename and expanded sections.
+- c6bfd7f / 3a69e26: added source folder discovery, read-only OAuth and recursive inventory.
+- ac960fa: connected section tabs and distinct amber, amethyst and emerald themes.
+- 8ed22ae / bcadcd3: local source settings and expansion into CNAB and Knowledge Base.
+- fe3e56e / a96918a / 9c4ab29: sourced quiz feedback links to indexed textbook lessons and topic-link fixes/verification.
+
+Historical entries summarize commit messages; they do not establish current deployment or fresh test results.
