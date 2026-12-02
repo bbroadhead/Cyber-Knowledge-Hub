@@ -1,0 +1,25 @@
+# Project status / session handoff
+
+Checkpoint: 2026-12-02. Application baseline: 14d584bf4b9db1ece8eae8ea328b0fdefb1f26b0 (Apply new Security+ and CNAB section logos).
+
+## Committed implementation
+- Three-section Cyber Knowledge Hub, renamed repository and Pages URL.
+- Security+ study, quiz, exam simulation, history and source links.
+- CNAB study/quiz and Knowledge Base local import, search and bookmarks.
+- Section themes and active branding; latest Security+ and CNAB logos committed.
+- Google OAuth read-only connection, recursive inventory, automatic folder discovery and manual source overrides.
+- Detailed Drive errors and reuse of prior consent without storing tokens.
+- Browser document text extraction and explicit review/import into local articles (4e406e5).
+- Persistent project documentation added in this checkpoint; README corrected.
+
+## Verification and limitations
+Repository commits and relevant index.html code inspected. No live browser, authenticated Drive, mobile or deployment tests were performed during this documentation checkpoint. Local/uncommitted work is unknown. Scanned PDF OCR, automatic quiz generation from extracted text and unattended ingestion are not implemented. Reload may require OAuth authorization again; backend-based persistence was declined.
+
+## Next recommended action (not yet approved)
+1. Verify latest branding on deployed Pages and test all three sections on mobile and desktop.
+2. With owner-authorized sample files, test Drive sign-in, discovery, sync, extraction, explicit review, import, reload persistence and duplicate handling.
+3. Ask owner which content ingestion or study feature to prioritize next; do not introduce a backend or automatic publication.
+4. Check publication authorization of existing public materials with owner; do not copy private course content into documentation.
+
+## Handoff procedure
+Read AGENTS.md and PROJECT_CONTEXT.md, compare latest commits against this checkpoint, and update this file after meaningful changes. Record test results and blockers rather than assuming success.
