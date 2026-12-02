@@ -1,12 +1,12 @@
 # Project status / session handoff
 
-Checkpoint: 2026-12-02. Application baseline: 14d584bf4b9db1ece8eae8ea328b0fdefb1f26b0 (Apply new Security+ and CNAB section logos).
+Checkpoint: 2026-12-02. Application baseline: 9f95904594d8e7f16ee881a8ef15f604c7f48b4a (Enlarge section logos in place and swap CNAB and Knowledge Base palettes).
 
 ## Committed implementation
 - Three-section Cyber Knowledge Hub, renamed repository and Pages URL.
 - Security+ study, quiz, exam simulation, history and source links.
 - CNAB study/quiz and Knowledge Base local import, search and bookmarks.
-- Section themes and active branding; latest Security+ and CNAB logos committed.
+- Section themes and active branding; latest Security+ and CNAB logos committed; all header logos scaled 20% in place, CNAB green and Knowledge Base purple. CSS changes verified in source; live visual testing pending.
 - Google OAuth read-only connection, recursive inventory, automatic folder discovery and manual source overrides.
 - Detailed Drive errors and reuse of prior consent without storing tokens.
 - Browser document text extraction and explicit review/import into local articles (4e406e5).
