@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-02 — Branding refinement
+- 9f95904: enlarged header logos by 20% using centered CSS transforms without changing layout dimensions; swapped CNAB to emerald and Knowledge Base to amethyst. Security+ unchanged. Live visual testing pending.
+
 ## 2026-12-02 — Project continuity documentation
 - Added AGENTS.md, PROJECT_CONTEXT.md and PROJECT_STATUS.md.
 - Updated README to reflect browser-side Drive extraction and reviewed local import.
