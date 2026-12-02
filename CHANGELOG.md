@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-02 — Header alignment
+- 72ef37e: centered logo and title horizontally, with local progress notice below; retained logo sizing and themes.
+
 ## 2026-12-02 — Navigation order
 - 8fcdc39: moved Knowledge Base to the first tab and made it the default landing section; Security+ and CNAB follow in their original relative order.
 
