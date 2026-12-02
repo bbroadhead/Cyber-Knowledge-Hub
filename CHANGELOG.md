@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-02 — Navigation order
+- 8fcdc39: moved Knowledge Base to the first tab and made it the default landing section; Security+ and CNAB follow in their original relative order.
+
 ## 2026-12-02 — Branding refinement
 - 9f95904: enlarged header logos by 20% using centered CSS transforms without changing layout dimensions; swapped CNAB to emerald and Knowledge Base to amethyst. Security+ unchanged. Live visual testing pending.
 
