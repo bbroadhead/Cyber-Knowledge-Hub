@@ -187,6 +187,11 @@ const root=document.getElementById('hub-extra'), nav=document.querySelector('[ar
 const key='cyber-hub-v1';let data={articles:[],questions:[],bookmarks:[],completed:[],history:[]};
 try{const saved=JSON.parse(localStorage.getItem(key));if(saved)data={...data,...saved}}catch{}
 let mode='security',sub='study',run=null,filter='',notice='';
+const driveKey='cyber-hub-drive-sources-v1';
+let sources={cnab:'',kb:''};try{sources={...sources,...JSON.parse(localStorage.getItem(driveKey)||'{}')}}catch{}
+function validFolder(v){try{const u=new URL(v);return u.origin==='https://drive.google.com'&&/^\/drive\/(?:u\/\d+\/)?folders\/[A-Za-z0-9_-]+\/?$/.test(u.pathname)?u.origin+u.pathname:''}catch{return ''}}
+function drivePanel(){const url=validFolder(sources[mode]||'');return '<div class="card"><h2>Google Drive source</h2><p class="muted">Save your approved source folder on this device. Opening it uses your existing Google sign-in. This is a folder shortcut, not automatic file synchronization.</p><label for="hub-drive-url">Drive folder URL</label> <input id="hub-drive-url" type="url" style="width:100%;max-width:560px" value="'+E(url)+'" placeholder="https://drive.google.com/drive/folders/…"><p><button class="btn" id="hub-drive-save">Save folder</button> '+(url?'<a class="btn" href="'+E(url)+'" target="_blank" rel="noopener noreferrer">Open source folder</a>':'')+'</p></div>'}
+
 const save=()=>{try{localStorage.setItem(key,JSON.stringify(data));return true}catch{notice='Unable to save locally. Storage may be full.';return false}};
 const E=esc;
 function renderHub(){
@@ -207,11 +212,12 @@ const list=data.articles.filter(a=>mode==='kb'||a.cnab===true).filter(a=>[a.titl
 h+='<div class="card"><label for="hub-search">Search topics</label> <input id="hub-search" value="'+E(filter)+'" placeholder="Search titles, categories, content"><p>'+list.length+' topics</p></div>';
 h+=list.map(a=>'<article class="card"><p class="muted">'+E(a.category)+'</p><h2>'+E(a.title)+'</h2><p style="white-space:pre-wrap">'+E(a.body)+'</p><p class="muted">'+E(a.source||'')+'</p><button class="btn" data-book="'+E(a.id)+'">'+(data.bookmarks.includes(a.id)?'Remove bookmark':'Bookmark')+'</button> '+(mode==='cnab'?'<button class="btn" data-done="'+E(a.id)+'">'+(data.completed.includes(a.id)?'Completed — undo':'Mark complete')+'</button>':'')+'</article>').join('')||'<div class="card">No matching topics. Import reviewed source material to populate this section.</div>';
 }
-root.innerHTML=h;
+root.innerHTML=drivePanel()+h;
 }
 document.querySelectorAll('[data-hub]').forEach(b=>b.onclick=()=>{mode=b.dataset.hub;filter='';notice='';renderHub()});
 root.addEventListener('input',e=>{if(e.target.id==='hub-search'){filter=e.target.value;const pos=e.target.selectionStart;renderHub();const input=document.getElementById('hub-search');input.focus();input.setSelectionRange(pos,pos)}});
 root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.id==='hub-drive-save'){const raw=document.getElementById('hub-drive-url').value.trim();const url=validFolder(raw);if(raw&&!url){notice='Enter a valid Google Drive folder URL.';renderHub();return}sources[mode]=url;try{localStorage.setItem(driveKey,JSON.stringify(sources));notice='Source folder saved on this device.'}catch{notice='Unable to save source folder.'}renderHub();return}
 if(b.dataset.hsub){sub=b.dataset.hsub;renderHub();return}
 if(b.id==='hub-import'){document.getElementById('hub-file').click();return}
 if(b.id==='hub-export'){const url=URL.createObjectURL(new Blob([JSON.stringify({articles:data.articles,questions:data.questions},null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='cyber-hub-content.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);return}
