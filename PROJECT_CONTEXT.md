@@ -1,0 +1,18 @@
+# Project context
+
+Cyber Knowledge Hub is a personal browser-based cybersecurity study and reference app, evolved from Security+ study tooling. Repository: bbroadhead/Cyber-Knowledge-Hub. Default branch: main. Live URL: https://bbroadhead.github.io/Cyber-Knowledge-Hub/.
+
+## Architecture and approved decisions
+- Static GitHub Pages deployment; no backend by owner preference. Main application HTML, CSS and JavaScript are in index.html.
+- Security+ SY0-701: study topics, completion/review flags, indexed lesson slides and textbook, randomized quizzes, exam simulation, performance/history and export.
+- CNAB Exam Prep: reviewed imported topics, completion tracking, imported multiple-choice questions and quiz history.
+- Knowledge Base: searchable imported articles and bookmarks.
+- Connected section navigation; Security+ amber/warm palette, CNAB amethyst, Knowledge Base emerald. Active section branding uses dedicated logos; preserve hub branding and mobile usability.
+- Security+ source index is loaded from data/lessons.json; source resources are under materials/. Preserve existing source links and verify authorization before publishing any materials.
+- Google Identity Services browser OAuth, Drive read-only scope, folder discovery and manual overrides, recursive inventory and in-session change detection. OAuth origin is https://bbroadhead.github.io (not the repository path).
+- Browser extraction supports text-based PDF, DOCX, PPTX, Google Docs, Google Slides and selected plain text formats. PDF.js and fflate are loaded from version-pinned CDN URLs. Extracted text must be explicitly reviewed before local article import. Extraction does not generate quiz questions.
+- Study progress, imported content and folder settings are browser-local; tokens and inventories are memory-only. Prior consent can be reused, but reload may require authorization again. No persistent refresh-token backend.
+- CNAB/KB JSON import and export are available; inspect actual schema in index.html before changing it.
+
+## Security and privacy
+Repository is public. Do not publish restricted course content, private folder links, credentials or personal imported data. Verify existing materials' publication authorization with owner; no audit is implied by this document. Preserve explicit review and least-privilege access.
