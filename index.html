@@ -72,6 +72,11 @@ body:is([data-hub-theme="cnab"],[data-hub-theme="kb"]) .btn:hover:not(:disabled)
 body:is([data-hub-theme="cnab"],[data-hub-theme="kb"]) :focus-visible{outline-color:var(--accent)}
 #hub-extra input:not([type=file]){background:rgba(0,0,0,.25);color:inherit;border:1px solid var(--edge);border-radius:10px;padding:10px;max-width:100%}
 @media(max-width:600px){[aria-label="Hub sections"]{margin-bottom:18px}[aria-label="Hub sections"] button{padding:14px 3px 11px}}
+
+/* Center the brand independently of the local progress notice. */
+body > header{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center}
+body > header .brand{justify-content:center;flex-wrap:nowrap;max-width:100%;text-align:center}
+body > header > .muted{align-self:center}
 </style><script src="https://accounts.google.com/gsi/client" async defer></script></head><body><header><div class="brand"><img class="brand-logo" src="assets/cyber-knowledge-hub-logo.png" alt="Cyber Knowledge Hub logo" width="48" height="48"> <span>Cyber Knowledge Hub</span></div><span class="muted small">Progress saved on this device</span></header><main><nav class="tabs" aria-label="Hub sections"><button data-hub="kb" class="active">Knowledge Base</button><button data-hub="security">Security+</button><button data-hub="cnab">CNAB Exam Prep</button></nav><nav class="tabs" aria-label="Main navigation"><button data-tab="dashboard" class="active">Dashboard</button><button data-tab="study">Study</button><button data-tab="quiz">Practice Quiz</button><button data-tab="history">History & Export</button></nav><section id="view"></section><section id="hub-extra" hidden></section><footer>Independent study aid, not affiliated with or endorsed by CompTIA. Starter content is illustrative and should be reviewed against your licensed course materials and the official exam objectives. Local data can be cleared by your browser.</footer></main>
 <script>
 'use strict';
