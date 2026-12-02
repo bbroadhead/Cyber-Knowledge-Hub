@@ -12,7 +12,7 @@ Browser-based cybersecurity study and reference application.
 
 ## Google Drive integration
 
-Connect Google Drive from CNAB or Knowledge Base using Google Identity Services. The app requests read-only Drive access, discovers the unlocked CWO source folder and its nested CNAB/CNOQC folder, and remembers source assignments locally. Manual folder overrides are supported. Sync now recursively inventories files and detects changes within the current session. Document extraction and automatic content ingestion are not yet implemented.
+Connect Google Drive from CNAB or Knowledge Base using Google Identity Services. The app requests read-only Drive access, discovers the unlocked CWO source folder and its nested CNAB/CNOQC folder, and remembers source assignments locally. Manual folder overrides are supported. Sync now recursively inventories files and detects changes within the current session. Browser-side text extraction supports text-based PDF, DOCX, PPTX, Google Docs, Google Slides and selected plain text formats. Extracted content must be reviewed and explicitly approved before saving locally as an article. Scanned-image OCR, automatic quiz generation and unattended ingestion are not implemented. Reload may require renewed OAuth authorization.
 
 OAuth authorized JavaScript origin: `https://bbroadhead.github.io`. Repository path changes do not require changing this origin. Never commit access tokens, client secrets, private folder URLs or restricted course materials.
 
@@ -22,5 +22,9 @@ Serve the repository using a static HTTP server. For Google authentication use a
 
 ## Privacy and content
 
-Study progress, imported content and folder settings are stored locally in the browser. OAuth access tokens and Drive inventories are held in memory. Clearing site data removes saved progress. Only import material authorized for personal retention and use. Do not publish restricted course material. The app is an independent study tool, not affiliated with CompTIA. CNAB and Knowledge Base content require reviewed imports; the Drive connection does not yet generate articles or questions.
+Study progress, imported content and folder settings are stored locally in the browser. OAuth access tokens and Drive inventories are held in memory. Clearing site data removes saved progress. Only import material authorized for personal retention and use. Do not publish restricted course material. The app is an independent study tool, not affiliated with CompTIA. CNAB and Knowledge Base content require reviewed imports; the Drive connection can import reviewed articles but does not automatically generate questions.
 
+
+## Development continuity
+
+Start each ChatGPT or Codex session with [AGENTS.md](AGENTS.md), [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md), [PROJECT_STATUS.md](PROJECT_STATUS.md) and [CHANGELOG.md](CHANGELOG.md). Compare them with recent commits and update them after meaningful changes. See PROJECT_STATUS.md for the next recommended task and verification limits.
