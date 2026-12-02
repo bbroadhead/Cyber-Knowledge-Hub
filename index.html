@@ -244,7 +244,7 @@ const save=()=>{try{localStorage.setItem(key,JSON.stringify(data));return true}c
 const E=esc;
 function renderHub(){
 document.body.dataset.hubTheme=mode;
-const logo=document.querySelector(".brand-logo");logo.src=mode==="security"?"assets/sec-plus-logo.png":"assets/cyber-knowledge-hub-logo.png";logo.alt=mode==="security"?"Security+ logo":"Cyber Knowledge Hub logo";
+const logo=document.querySelector(".brand-logo");logo.src=mode==="security"?"assets/sec-plus-logo.png":mode==="cnab"?"assets/cnab-logo.png":"assets/cyber-knowledge-hub-logo.png";logo.alt=mode==="security"?"Security+ logo":mode==="cnab"?"CNAB logo":"Cyber Knowledge Hub logo";
 nav.hidden=original.hidden=mode!=='security';root.hidden=mode==='security';
 document.querySelectorAll('[data-hub]').forEach(b=>{b.classList.toggle('active',b.dataset.hub===mode);b.setAttribute('aria-pressed',String(b.dataset.hub===mode))});
 if(mode==='security')return;
