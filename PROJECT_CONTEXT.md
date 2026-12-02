@@ -16,3 +16,5 @@ Cyber Knowledge Hub is a personal browser-based cybersecurity study and referenc
 
 ## Security and privacy
 Repository is public. Do not publish restricted course content, private folder links, credentials or personal imported data. Verify existing materials' publication authorization with owner; no audit is implied by this document. Preserve explicit review and least-privilege access.
+
+- Header logo and title are centered horizontally as a group across screen sizes; local progress notice is centered below.
