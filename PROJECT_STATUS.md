@@ -1,6 +1,6 @@
 # Project status / session handoff
 
-Checkpoint: 2026-12-02. Application baseline: 8fcdc3980232657ca4755277d2450fff4eb34ef6 (Knowledge Base first and default).
+Checkpoint: 2026-12-02. Application baseline: 72ef37ef5f236e644078a8c48c5e96686422acbf (Centered header branding).
 
 ## Committed implementation
 - Three-section Cyber Knowledge Hub, renamed repository and Pages URL.
@@ -11,6 +11,8 @@ Checkpoint: 2026-12-02. Application baseline: 8fcdc3980232657ca4755277d2450fff4e
 - Detailed Drive errors and reuse of prior consent without storing tokens.
 - Browser document text extraction and explicit review/import into local articles (4e406e5).
 - Persistent project documentation added in this checkpoint; README corrected.
+
+- Header logo and title centered together; progress notice centered below. Live visual verification pending.
 
 ## Verification and limitations
 Repository commits and relevant index.html code inspected. No live browser, authenticated Drive, mobile or deployment tests were performed during this documentation checkpoint. Local/uncommitted work is unknown. Scanned PDF OCR, automatic quiz generation from extracted text and unattended ingestion are not implemented. Reload may require OAuth authorization again; backend-based persistence was declined.
