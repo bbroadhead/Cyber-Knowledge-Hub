@@ -31,3 +31,5 @@ Historical entries summarize commit messages; they do not establish current depl
 - 064c9c2: added Security+ PDF resource and browser-side keyword search with page links. Live verification pending.
 
 - 9839323: added objective reference checklist and cross-source candidate discovery in Security+ Study.
+
+- Added 11 scenario questions with objective tags, difficulty and individual answer explanations; displayed in quiz feedback and results.
