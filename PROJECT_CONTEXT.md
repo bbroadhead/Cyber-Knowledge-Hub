@@ -18,3 +18,5 @@ Cyber Knowledge Hub is a personal browser-based cybersecurity study and referenc
 Repository is public. Do not publish restricted course content, private folder links, credentials or personal imported data. Verify existing materials' publication authorization with owner; no audit is implied by this document. Preserve explicit review and least-privilege access.
 
 - Header logo and title are centered horizontally as a group across screen sizes; local progress notice is centered below.
+
+- Owner confirmed permission to redistribute the added Professor Messer course notes on 2026-12-07. Security+ Resources links the PDF and searches its text on demand using PDF.js; extracted text stays in session memory.
