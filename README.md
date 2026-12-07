@@ -32,3 +32,5 @@ Start each ChatGPT or Codex session with [AGENTS.md](AGENTS.md), [PROJECT_CONTEX
 Security+ Resources includes the Professor Messer SY0-701 course notes PDF and on-demand browser-side keyword search with page links. The PDF text is not persisted or used to generate questions automatically.
 
 The Security+ Study objective checklist includes 28 summarized objective headings and candidate source searches; verify matches before treating them as authoritative mappings.
+
+- Added Professor Messer SY0-701 Practice Exams (2024) PDF to Security+ course materials and practice quiz screen. Original PDF opens separately; questions and answer keys have not been extracted or imported into interactive quizzes. Live verification pending.
