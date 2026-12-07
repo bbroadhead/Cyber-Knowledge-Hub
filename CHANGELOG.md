@@ -26,3 +26,6 @@
 - fe3e56e / a96918a / 9c4ab29: sourced quiz feedback links to indexed textbook lessons and topic-link fixes/verification.
 
 Historical entries summarize commit messages; they do not establish current deployment or fresh test results.
+
+## 2026-12-07 — Professor Messer notes
+- 064c9c2: added Security+ PDF resource and browser-side keyword search with page links. Live verification pending.
