@@ -2203,6 +2203,259 @@
       "slide": 5,
       "explanation": "The Risk Identification and Assessment slide defines inherent risk before mitigation; Risk Management Strategies describes residual risk after mitigation.",
       "style": "scenario"
+    },
+    {
+      "lesson": 1,
+      "slide": 11,
+      "domain": 1,
+      "objective": "1.1",
+      "difficulty": "intermediate",
+      "prompt": "A security appliance automatically enforces access restrictions. Which control category describes its implementation?",
+      "options": [
+        "Technical",
+        "Managerial",
+        "Operational",
+        "Physical"
+      ],
+      "answer": 0,
+      "explanation": "Software and appliances implement technical controls.",
+      "rationales": [
+        "Software and appliances implement technical controls.",
+        "Managerial controls provide oversight.",
+        "Operational controls rely on people.",
+        "Physical controls protect premises or hardware."
+      ],
+      "reviewStatus": "slide-preview-reviewed"
+    },
+    {
+      "lesson": 1,
+      "slide": 13,
+      "domain": 1,
+      "objective": "1.1",
+      "difficulty": "intermediate",
+      "prompt": "An organization uses an alternative safeguard because its required primary safeguard cannot be deployed. What is the alternative?",
+      "options": [
+        "Compensating",
+        "Detective",
+        "Directive",
+        "Deterrent"
+      ],
+      "answer": 0,
+      "explanation": "A compensating control substitutes for a primary control.",
+      "rationales": [
+        "A compensating control substitutes for a primary control.",
+        "Detective controls identify events.",
+        "Directive controls establish required behavior.",
+        "Deterrent controls discourage attempts."
+      ],
+      "reviewStatus": "slide-preview-reviewed"
+    },
+    {
+      "lesson": 2,
+      "slide": 5,
+      "domain": 2,
+      "objective": "2.1",
+      "difficulty": "intermediate",
+      "prompt": "An attacker develops novel exploits rather than relying on commodity tools. Which attribute does this most directly demonstrate?",
+      "options": [
+        "High capability",
+        "Internal access",
+        "Financial motivation",
+        "Accidental intent"
+      ],
+      "answer": 0,
+      "explanation": "Developing new attacks indicates high capability.",
+      "rationales": [
+        "Developing new attacks indicates high capability.",
+        "Access is not established by tool sophistication.",
+        "Motivation cannot be inferred from capability alone.",
+        "Developing exploits does not establish accidental intent."
+      ],
+      "reviewStatus": "slide-preview-reviewed"
+    },
+    {
+      "lesson": 3,
+      "slide": 5,
+      "domain": 1,
+      "objective": "1.4",
+      "difficulty": "intermediate",
+      "prompt": "A backup service needs to encrypt a large volume of data efficiently. Which approach is most appropriate for bulk encryption?",
+      "options": [
+        "Symmetric encryption",
+        "Digital signature",
+        "Hashing",
+        "Asymmetric encryption"
+      ],
+      "answer": 0,
+      "explanation": "Symmetric encryption is efficient for bulk data.",
+      "rationales": [
+        "Symmetric encryption is efficient for bulk data.",
+        "Signatures authenticate and protect integrity rather than encrypt bulk data.",
+        "Hashing is not reversible encryption.",
+        "Asymmetric encryption is generally less efficient for bulk data."
+      ],
+      "reviewStatus": "slide-preview-reviewed"
+    },
+    {
+      "lesson": 5,
+      "slide": 6,
+      "domain": 3,
+      "objective": "3.2",
+      "difficulty": "intermediate",
+      "prompt": "A campus network needs smaller broadcast domains and separation between departments. Which design principle addresses both?",
+      "options": [
+        "Segmentation",
+        "Flat topology",
+        "Shared administrator accounts",
+        "Removing switching infrastructure"
+      ],
+      "answer": 0,
+      "explanation": "Segmentation separates logical network groups.",
+      "rationales": [
+        "Segmentation separates logical network groups.",
+        "A flat topology does not separate broadcast domains.",
+        "Shared accounts do not provide network separation.",
+        "Removing switches does not establish segmentation."
+      ],
+      "reviewStatus": "slide-preview-reviewed"
+    },
+    {
+      "lesson": 7,
+      "slide": 4,
+      "domain": 4,
+      "objective": "4.2",
+      "difficulty": "intermediate",
+      "prompt": "An administrator needs a centralized inventory of configuration items. Which system is most appropriate?",
+      "options": [
+        "CMDB",
+        "VPN",
+        "Certificate authority",
+        "Mail relay"
+      ],
+      "answer": 0,
+      "explanation": "A configuration management database tracks configuration items.",
+      "rationales": [
+        "A configuration management database tracks configuration items.",
+        "A VPN provides protected connectivity.",
+        "A certificate authority issues certificates.",
+        "A mail relay forwards messages."
+      ],
+      "reviewStatus": "slide-preview-reviewed"
+    },
+    {
+      "lesson": 9,
+      "slide": 3,
+      "domain": 4,
+      "objective": "4.1",
+      "difficulty": "intermediate",
+      "prompt": "A team wants a consistent approved set of operating system and network device settings. What should it establish?",
+      "options": [
+        "Secure baseline",
+        "Risk appetite",
+        "Incident timeline",
+        "Certificate chain"
+      ],
+      "answer": 0,
+      "explanation": "A secure baseline defines standard configurations.",
+      "rationales": [
+        "A secure baseline defines standard configurations.",
+        "Risk appetite defines acceptable risk.",
+        "An incident timeline records events.",
+        "A certificate chain establishes certificate trust."
+      ],
+      "reviewStatus": "slide-preview-reviewed"
+    },
+    {
+      "lesson": 12,
+      "slide": 6,
+      "domain": 4,
+      "objective": "4.8",
+      "difficulty": "intermediate",
+      "prompt": "Responders suspect an intruder monitors corporate email. Which communication method best avoids alerting the intruder?",
+      "options": [
+        "Out-of-band communication",
+        "Corporate email thread",
+        "Public incident announcement",
+        "Shared compromised chat channel"
+      ],
+      "answer": 0,
+      "explanation": "Out-of-band communication uses a separate channel.",
+      "rationales": [
+        "Out-of-band communication uses a separate channel.",
+        "Corporate email may be monitored.",
+        "A public announcement can alert the intruder.",
+        "A compromised chat channel exposes response plans."
+      ],
+      "reviewStatus": "slide-preview-reviewed"
+    },
+    {
+      "lesson": 14,
+      "slide": 5,
+      "domain": 5,
+      "objective": "5.1",
+      "difficulty": "intermediate",
+      "prompt": "A new employee must be onboarded consistently using a repeatable sequence of actions. Which document best meets this need?",
+      "options": [
+        "Procedure",
+        "Risk appetite statement",
+        "General guideline",
+        "Mission statement"
+      ],
+      "answer": 0,
+      "explanation": "Procedures specify repeatable steps.",
+      "rationales": [
+        "Procedures specify repeatable steps.",
+        "Risk appetite describes tolerated risk.",
+        "Guidelines are flexible recommendations.",
+        "A mission statement describes organizational purpose."
+      ],
+      "reviewStatus": "slide-preview-reviewed"
+    },
+    {
+      "lesson": 15,
+      "slide": 4,
+      "domain": 5,
+      "objective": "5.2",
+      "difficulty": "intermediate",
+      "prompt": "An analyst estimates risk using monetary loss values instead of subjective severity categories. Which approach is being used?",
+      "options": [
+        "Quantitative analysis",
+        "Qualitative analysis",
+        "Risk avoidance",
+        "Risk transfer"
+      ],
+      "answer": 0,
+      "explanation": "Quantitative analysis assigns measurable values.",
+      "rationales": [
+        "Quantitative analysis assigns measurable values.",
+        "Qualitative analysis uses subjective judgments.",
+        "Avoidance eliminates the risky activity.",
+        "Transfer shifts some financial consequences to another party."
+      ],
+      "reviewStatus": "slide-preview-reviewed"
+    },
+    {
+      "lesson": 16,
+      "slide": 5,
+      "domain": 3,
+      "objective": "3.3",
+      "difficulty": "intermediate",
+      "prompt": "A law requires certain records to be processed and stored within a specified jurisdiction. Which concept applies?",
+      "options": [
+        "Data sovereignty",
+        "Data deduplication",
+        "Data masking",
+        "Data availability"
+      ],
+      "answer": 0,
+      "explanation": "Data sovereignty concerns jurisdictional restrictions on data.",
+      "rationales": [
+        "Data sovereignty concerns jurisdictional restrictions on data.",
+        "Deduplication removes redundant copies.",
+        "Masking obscures sensitive values.",
+        "Availability concerns access when needed."
+      ],
+      "reviewStatus": "slide-preview-reviewed"
     }
   ]
 }
