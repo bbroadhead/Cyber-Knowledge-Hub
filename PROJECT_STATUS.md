@@ -33,3 +33,5 @@ Read AGENTS.md and PROJECT_CONTEXT.md, compare latest commits against this check
 - 9839323: added 28 summarized SY0-701 objective headings, separate local review checklist and keyword-based candidate references across slides, textbook headings and Messer PDF search. Not a verified source mapping. Browser tests pending. Next: validate mappings and author reviewed questions; existing bank unchanged.
 
 - 4733927 / 1d9633d: added 11 original scenario questions (161 slide-linked total), objective and difficulty metadata, and individual choice rationales. Reviewed against indexed slide excerpts only; full PDF cross-check and browser/CI tests pending. Existing questions remain unchanged. Next: validate source coverage and expand in reviewed batches.
+
+- Temporarily hidden and disabled Knowledge Base navigation at owner request; Security+ is default, CNAB remains visible. Knowledge Base implementation and local data retained. Live verification pending.
