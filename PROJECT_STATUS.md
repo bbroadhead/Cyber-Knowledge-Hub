@@ -29,3 +29,5 @@ Read AGENTS.md and PROJECT_CONTEXT.md, compare latest commits against this check
 ## 2026-12-07 checkpoint
 - Commit 064c9c2 adds Professor Messer PDF resource and on-demand page search. Owner confirmed redistribution permission for this document.
 - Source change committed; browser search, deployment and automated tests not yet verified. Next: verify PDF loading/search and map notes to exam objectives before authoring source-verified questions.
+
+- 9839323: added 28 summarized SY0-701 objective headings, separate local review checklist and keyword-based candidate references across slides, textbook headings and Messer PDF search. Not a verified source mapping. Browser tests pending. Next: validate mappings and author reviewed questions; existing bank unchanged.
