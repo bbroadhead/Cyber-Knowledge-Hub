@@ -30,3 +30,5 @@ Study progress, imported content and folder settings are stored locally in the b
 Start each ChatGPT or Codex session with [AGENTS.md](AGENTS.md), [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md), [PROJECT_STATUS.md](PROJECT_STATUS.md) and [CHANGELOG.md](CHANGELOG.md). Compare them with recent commits and update them after meaningful changes. See PROJECT_STATUS.md for the next recommended task and verification limits.
 
 Security+ Resources includes the Professor Messer SY0-701 course notes PDF and on-demand browser-side keyword search with page links. The PDF text is not persisted or used to generate questions automatically.
+
+The Security+ Study objective checklist includes 28 summarized objective headings and candidate source searches; verify matches before treating them as authoritative mappings.
