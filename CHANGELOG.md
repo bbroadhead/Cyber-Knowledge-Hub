@@ -29,3 +29,5 @@ Historical entries summarize commit messages; they do not establish current depl
 
 ## 2026-12-07 — Professor Messer notes
 - 064c9c2: added Security+ PDF resource and browser-side keyword search with page links. Live verification pending.
+
+- 9839323: added objective reference checklist and cross-source candidate discovery in Security+ Study.
