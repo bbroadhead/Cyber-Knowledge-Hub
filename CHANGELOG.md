@@ -33,3 +33,5 @@ Historical entries summarize commit messages; they do not establish current depl
 - 9839323: added objective reference checklist and cross-source candidate discovery in Security+ Study.
 
 - Added 11 scenario questions with objective tags, difficulty and individual answer explanations; displayed in quiz feedback and results.
+
+- Temporarily hidden and disabled Knowledge Base navigation at owner request; Security+ is default, CNAB remains visible. Knowledge Base implementation and local data retained. Live verification pending.
