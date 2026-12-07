@@ -37,3 +37,5 @@ Read AGENTS.md and PROJECT_CONTEXT.md, compare latest commits against this check
 - Temporarily hidden and disabled Knowledge Base navigation at owner request; Security+ is default, CNAB remains visible. Knowledge Base implementation and local data retained. Live verification pending.
 
 - Added Professor Messer SY0-701 Practice Exams (2024) PDF to Security+ course materials and practice quiz screen. Original PDF opens separately; questions and answer keys have not been extracted or imported into interactive quizzes. Live verification pending.
+
+- Messer-only quiz section supports independent JSON bank, single/multiple answers, source answer page links, exam selection and original/random ordering. PDF binary accessible through GitHub as base64 but not transferred to local PDF extraction runtime; actual bank not populated or verified. Browser tests pending.
