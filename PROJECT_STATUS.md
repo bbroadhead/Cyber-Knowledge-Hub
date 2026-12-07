@@ -25,3 +25,7 @@ Repository commits and relevant index.html code inspected. No live browser, auth
 
 ## Handoff procedure
 Read AGENTS.md and PROJECT_CONTEXT.md, compare latest commits against this checkpoint, and update this file after meaningful changes. Record test results and blockers rather than assuming success.
+
+## 2026-12-07 checkpoint
+- Commit 064c9c2 adds Professor Messer PDF resource and on-demand page search. Owner confirmed redistribution permission for this document.
+- Source change committed; browser search, deployment and automated tests not yet verified. Next: verify PDF loading/search and map notes to exam objectives before authoring source-verified questions.
