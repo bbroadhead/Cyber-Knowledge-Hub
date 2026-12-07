@@ -77,7 +77,8 @@ body:is([data-hub-theme="cnab"],[data-hub-theme="kb"]) :focus-visible{outline-co
 body > header{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center}
 body > header .brand{justify-content:center;flex-wrap:nowrap;max-width:100%;text-align:center}
 body > header > .muted{align-self:center}
-</style><script src="https://accounts.google.com/gsi/client" async defer></script></head><body><header><div class="brand"><img class="brand-logo" src="assets/cyber-knowledge-hub-logo.png" alt="Cyber Knowledge Hub logo" width="48" height="48"> <span>Cyber Knowledge Hub</span></div><span class="muted small">Progress saved on this device</span></header><main><nav class="tabs" aria-label="Hub sections"><button data-hub="kb" class="active">Knowledge Base</button><button data-hub="security">Security+</button><button data-hub="cnab">CNAB Exam Prep</button></nav><nav class="tabs" aria-label="Main navigation"><button data-tab="dashboard" class="active">Dashboard</button><button data-tab="study">Study</button><button data-tab="quiz">Practice Quiz</button><button data-tab="history">History & Export</button></nav><section id="view"></section><section id="hub-extra" hidden></section><footer>Independent study aid, not affiliated with or endorsed by CompTIA. Starter content is illustrative and should be reviewed against your licensed course materials and the official exam objectives. Local data can be cleared by your browser.</footer></main>
+[data-hub][hidden]{display:none!important}
+</style><script src="https://accounts.google.com/gsi/client" async defer></script></head><body><header><div class="brand"><img class="brand-logo" src="assets/cyber-knowledge-hub-logo.png" alt="Cyber Knowledge Hub logo" width="48" height="48"> <span>Cyber Knowledge Hub</span></div><span class="muted small">Progress saved on this device</span></header><main><nav class="tabs" aria-label="Hub sections"><button data-hub="kb" hidden disabled>Knowledge Base</button><button data-hub="security" class="active">Security+</button><button data-hub="cnab">CNAB Exam Prep</button></nav><nav class="tabs" aria-label="Main navigation"><button data-tab="dashboard" class="active">Dashboard</button><button data-tab="study">Study</button><button data-tab="quiz">Practice Quiz</button><button data-tab="history">History & Export</button></nav><section id="view"></section><section id="hub-extra" hidden></section><footer>Independent study aid, not affiliated with or endorsed by CompTIA. Starter content is illustrative and should be reviewed against your licensed course materials and the official exam objectives. Local data can be cleared by your browser.</footer></main>
 <script>
 'use strict';
 const domains=[
@@ -249,7 +250,7 @@ function render(){if(session&&session.deadline&&Date.now()>=session.deadline){fi
 const root=document.getElementById('hub-extra'), nav=document.querySelector('[aria-label="Main navigation"]'), original=document.getElementById('view');
 const key='cyber-hub-v1';let data={articles:[],questions:[],bookmarks:[],completed:[],history:[]};
 try{const saved=JSON.parse(localStorage.getItem(key));if(saved)data={...data,...saved}}catch{}
-let mode='kb',sub='study',run=null,filter='',notice='';
+let mode='security',sub='study',run=null,filter='',notice='';
 const driveKey='cyber-hub-drive-sources-v1';
 let sources={cnab:'',kb:''};try{sources={...sources,...JSON.parse(localStorage.getItem(driveKey)||'{}')}}catch{}
 function validFolder(v){try{const u=new URL(v);return u.origin==='https://drive.google.com'&&/^\/drive\/(?:u\/\d+\/)?folders\/[A-Za-z0-9_-]+\/?$/.test(u.pathname)?u.origin+u.pathname:''}catch{return ''}}
@@ -307,7 +308,7 @@ h+=list.map(a=>'<article class="card"><p class="muted">'+E(a.category)+'</p><h2>
 }
 root.innerHTML=drivePanel()+reviewPanel()+h;
 }
-document.querySelectorAll('[data-hub]').forEach(b=>b.onclick=()=>{mode=b.dataset.hub;filter='';notice='';renderHub()});
+document.querySelectorAll('[data-hub]').forEach(b=>b.onclick=()=>{if(b.hidden||b.disabled)return;mode=b.dataset.hub;filter='';notice='';renderHub()});
 root.addEventListener('input',e=>{if(e.target.id==='hub-search'){filter=e.target.value;const pos=e.target.selectionStart;renderHub();const input=document.getElementById('hub-search');input.focus();input.setSelectionRange(pos,pos)}});
 root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
 if(b.dataset.extract){if(draft&&!confirm('Discard the current unapproved draft?'))return;extractFile(b.dataset.extract);return}
