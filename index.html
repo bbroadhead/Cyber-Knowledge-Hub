@@ -263,7 +263,7 @@ function exportCsv(){let rows=[['Session date','Session ID','Domain','Question',
 const messerBankKey='messer-reviewed-bank-v1',messerRunKey='messer-active-quiz-v1',messerHistoryKey='messer-history-v1';
 function messerRead(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}}
 function messerWrite(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true}catch{return false}}
-let messerBank=[],messerRun=null,messerNotice='',messerHistory=messerRead(messerHistoryKey,[]);
+let messerBank=[],messerRun=null,messerNotice='',messerBankError=false,messerHistory=messerRead(messerHistoryKey,[]);
 if(!Array.isArray(messerHistory))messerHistory=[];
 let messerExamFilter='all',messerKeepOrder=false,messerCount=10;
 function messerPool(){return messerBank.filter(q=>messerExamFilter==='all'||q.exam===messerExamFilter)}
@@ -281,7 +281,7 @@ function messerQuiz(){
   return '<h1>Messer Practice Quiz</h1><div class="card"><p>Question '+(r.index+1)+' of '+r.questions.length+' · Exam '+esc(q.exam)+' · Original question '+q.number+'</p><div class="progress" aria-hidden="true"><div class="fill" style="width:'+pct(r.index,r.questions.length)+'%"></div></div><h2 class="messer-prompt">'+esc(q.prompt)+'</h2>'+(q.questionPage?'<p class="small">'+messerPdfLink(q.questionPage,'Original question page')+'</p>':'')+'<fieldset class="messer-options"><legend>'+ (q.answers.length>1?'Select '+q.answers.length+' answers':'Select one answer')+'</legend>'+q.options.map((o,i)=>'<label class="option'+(r.checked&&q.answers.includes(i)?' correct':r.checked&&r.selected.includes(i)?' wrong':'')+'"><input type="'+(q.answers.length>1?'checkbox':'radio')+'" name="messer-choice" value="'+i+'" '+(r.checked?'disabled':'')+' '+(r.selected.includes(i)?'checked':'')+' onchange="messerSelect('+i+',this.checked)"> <span>'+esc(o)+'</span></label>').join('')+'</fieldset>'+(r.checked?'<div class="tip" role="status"><strong>'+(r.right?'Correct':'Incorrect')+'</strong><p>Correct: '+q.answers.map(i=>esc(q.options[i])).join('; ')+'</p><details><summary>Read the explanation</summary><p>'+esc(q.explanation)+'</p></details><p>'+messerPdfLink(q.answerPage,'Original answer page')+'</p></div><p><button class="btn primary" onclick="messerNext()">'+(r.index+1===r.questions.length?'See results':'Next question')+'</button></p>':'<button id="messer-check" class="btn primary" '+(!r.selected.length?'disabled':'')+' onclick="messerCheck()">Check answer</button>')+'</div><button class="btn" onclick="if(confirm(&quot;End this Messer quiz?&quot;)){resetMesserRun()}">End quiz</button>';
  }
  const available=messerPool().length,missed=messerMissed().length,exams=[...new Set(messerBank.map(q=>q.exam))].sort();
- return '<h1>Messer Practice Quiz</h1><div class="card"><h2>Professor Messer practice exams</h2><p>Use the personal import file to practice questions from Exams A, B, and C. The bank and results stay in this browser and are kept separate from the regular Security+ quiz.</p><p role="status">'+esc(messerNotice||(messerBank.length?messerBank.length+' questions loaded':'No questions imported yet. Save your Messer JSON to Files, then choose it below.'))+'</p><label>Import Messer question bank (JSON) <input type="file" accept=".json,application/json" onchange="importMesserBank(this)"></label>'+(messerBank.length?'<label>Exam <select id="messer-exam" onchange="messerExamFilter=this.value;render()"><option value="all">All Messer exams</option>'+exams.map(e=>'<option value="'+esc(e)+'" '+(messerExamFilter===e?'selected':'')+'>Exam '+esc(e)+'</option>').join('')+'</select></label><label><input type="checkbox" id="messer-original-order" '+(messerKeepOrder?'checked':'')+' onchange="messerKeepOrder=this.checked"> Preserve original question order</label><label>Question count <input id="messer-count" type="number" min="1" max="'+available+'" value="'+Math.min(messerCount,available)+'" oninput="messerCount=Math.max(1,Math.trunc(Number(this.value))||10)"> <span class="muted small">('+available+' available)</span></label><div class="flex"><button class="btn primary" onclick="startMesserQuiz()">Start Messer quiz</button><button class="btn" '+(!missed?'disabled':'')+' onclick="startMesserQuiz(true)">Retry missed ('+missed+')</button></div>':'')+'</div>'+(messerHistory.length?'<div class="card"><h2>Messer history</h2>'+messerHistory.slice(-8).reverse().map(r=>'<p>'+esc(new Date(r.date).toLocaleDateString())+' · '+esc(r.exam==='all'?'Mixed exams':'Exam '+r.exam)+' · '+r.correct+' / '+r.total+' correct</p>').join('')+'</div>':'')+practiceExamResource();
+ return '<h1>Messer Practice Quiz</h1><div class="card"><h2>Professor Messer practice exams</h2><p>Practice multiple-choice questions from Exams A, B, and C. No import is required. Your results stay in this browser and are kept separate from the regular Security+ quiz.</p><p role="status">'+esc(messerNotice||(messerBank.length?messerBank.length+' questions loaded':(messerBankError?'Could not load the question bank.':'Loading the Messer question bank…')))+'</p>'+(messerBankError&&!messerBank.length?'<button class="btn" onclick="retryPublishedMesserBank()">Retry loading question bank</button>':'')+'<label>Import Messer question bank (optional JSON) <input type="file" accept=".json,application/json" onchange="importMesserBank(this)"></label>'+(messerBank.length?'<label>Exam <select id="messer-exam" onchange="messerExamFilter=this.value;render()"><option value="all">All Messer exams</option>'+exams.map(e=>'<option value="'+esc(e)+'" '+(messerExamFilter===e?'selected':'')+'>Exam '+esc(e)+'</option>').join('')+'</select></label><label><input type="checkbox" id="messer-original-order" '+(messerKeepOrder?'checked':'')+' onchange="messerKeepOrder=this.checked"> Preserve original question order</label><label>Question count <input id="messer-count" type="number" min="1" max="'+available+'" value="'+Math.min(messerCount,available)+'" oninput="messerCount=Math.max(1,Math.trunc(Number(this.value))||10)"> <span class="muted small">('+available+' available)</span></label><div class="flex"><button class="btn primary" onclick="startMesserQuiz()">Start Messer quiz</button><button class="btn" '+(!missed?'disabled':'')+' onclick="startMesserQuiz(true)">Retry missed ('+missed+')</button></div>':'')+'</div>'+(messerHistory.length?'<div class="card"><h2>Messer history</h2>'+messerHistory.slice(-8).reverse().map(r=>'<p>'+esc(new Date(r.date).toLocaleDateString())+' · '+esc(r.exam==='all'?'Mixed exams':'Exam '+r.exam)+' · '+r.correct+' / '+r.total+' correct</p>').join('')+'</div>':'')+practiceExamResource();
 }
 function validMesserBank(d){
  const qs=d?.questions;
@@ -329,8 +329,20 @@ function messerNext(){
  }
  saveMesserRun();render();
 }
+async function fetchPublishedMesserBank(){
+ try{
+  const response=await fetch('data/messer-questions.json',{cache:'no-cache'});
+  if(!response.ok)throw Error('Question bank unavailable');
+  const published=await response.json();
+  if(!validMesserBank(published))throw Error('Invalid question bank');
+  if(!messerBank.length)messerBank=published.questions;
+ }catch{if(!messerBank.length)messerBankError=true}
+ if(tab==='messer'&&!messerRun)render();
+}
+function retryPublishedMesserBank(){messerBankError=false;messerNotice='';render();fetchPublishedMesserBank()}
 function loadMesserBank(){
  const d=messerRead(messerBankKey,null);if(validMesserBank(d))messerBank=d.questions;
+ else fetchPublishedMesserBank();
  const r=messerRead(messerRunKey,null);
  if(r&&validMesserBank({source:practiceExamPath,questions:r.questions})&&Array.isArray(r.review)&&Array.isArray(r.selected)&&Number.isInteger(r.index)&&r.index>=0&&r.index<=r.questions.length)messerRun=r;
 }

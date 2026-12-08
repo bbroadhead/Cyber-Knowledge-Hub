@@ -21,4 +21,4 @@ Repository is public. Do not publish restricted course content, private folder l
 
 - Owner confirmed permission to redistribute the added Professor Messer course notes on 2026-12-07. Security+ Resources links the PDF and searches its text on demand using PDF.js; extracted text stays in session memory.
 
-- The Messer practice bank is a personal JSON import, stored and graded locally. Its quiz sessions and history are independent from the general Security+ quiz. Do not publish extracts from personal exam materials in this repository.
+- The owner explicitly confirmed redistribution permission for the Professor Messer practice exam question bank and asked to publish it on December 8, 2026. The app loads the approved question bank from the repository by default. An optional locally imported bank takes precedence. Active sessions and scores remain private to the browser and separate from the regular quiz.

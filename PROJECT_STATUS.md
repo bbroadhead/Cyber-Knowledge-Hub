@@ -46,3 +46,8 @@ Read AGENTS.md and PROJECT_CONTEXT.md, compare latest commits against this check
 - Added a Security+ dashboard drill and restored 60 textbook heading links, checked against the printed table of contents. The slide extraction script now shares the textbook heading fallback so it will not silently clear the index.
 - Verification: static tests and source reference audit passed (161 linked slide questions, no broken slide references). This checks references, not the validity of every existing answer. Real-import mobile Chromium test passed for loading all three exams, scoring, resume and retry. Native iPhone Safari and authenticated Drive were not tested.
 - After the exam, the next useful improvement is to audit objective-to-topic coverage and extend the original practice bank. Do not change the Knowledge Base lock or merge Messer scores into the general history without user direction.
+
+## 2026-12-08 — Published Messer bank
+- After the owner confirmed redistribution permission for these practice exams specifically, committed the exact 255-question import as `data/messer-questions.json` and restored automatic loading. This supersedes the earlier private-import-only handoff.
+- Retained optional local imports, existing quiz progress and separate history. No user score or other local data is published.
+- Added static and Chromium tests for a fresh browser loading and starting the published bank without an import.

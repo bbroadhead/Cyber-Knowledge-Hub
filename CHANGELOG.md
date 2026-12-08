@@ -45,3 +45,4 @@ Historical entries summarize commit messages; they do not establish current depl
 - Finished local-only Messer bank import, separate resume and result history, missed-question retries, and mobile answer feedback with links back to the source PDF.
 - Fixed smoke-test selection of the application script and made browser testing accept a valid textbook lesson fallback.
 - Restored the textbook's 60 verified heading links and kept them from being erased by slide regeneration.
+- Published the owner-authorized Messer bank and made the Messer tab load all 255 questions automatically.

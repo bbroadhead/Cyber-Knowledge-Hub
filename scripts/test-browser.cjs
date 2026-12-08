@@ -57,6 +57,14 @@ const assert=require('node:assert/strict');
    assert.equal(await page.locator('.sub').count()>=2,true,'Quiz history contains both sessions');
    // Verify local-only Messer import, grading, reload and independent history.
    await page.getByRole('button',{name:'Messer Practice Quiz',exact:true}).click();
+   await page.getByText('255 questions loaded',{exact:true}).waitFor();
+   await page.locator('#messer-exam').selectOption('C');
+   await page.getByText('(85 available)',{exact:true}).waitFor();
+   await page.locator('#messer-count').fill('1');
+   await page.getByRole('button',{name:'Start Messer quiz'}).click();
+   await page.getByText(/Question 1 of 1 · Exam C/).waitFor();
+   page.once('dialog',dialog=>dialog.accept());
+   await page.getByRole('button',{name:'End quiz'}).click();
    const fixture={source:"materials/Messer_J._Professor_Messer's_SY0-701_CompTIA_Security_+_Practice_Exams_2024.pdf",questions:[
     {exam:'A',number:6,prompt:'Which control is preventive?',options:['A door lock','An audit log'],answers:[0],explanation:'A door lock prevents entry.',answerPage:52},
     {exam:'B',number:6,prompt:'Choose two recovery measures.',options:['Restores','Backups','Password rotation'],answers:[0,1],explanation:'Restores and backups support recovery.',answerPage:177}

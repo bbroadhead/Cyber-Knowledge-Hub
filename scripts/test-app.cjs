@@ -5,6 +5,8 @@ const vm=require('node:vm');
 const html=fs.readFileSync('index.html','utf8');
 const source=JSON.parse(fs.readFileSync('data/source-questions.json','utf8'));
 const lessonsIndex=JSON.parse(fs.readFileSync('data/lessons.json','utf8'));
+const messer=JSON.parse(fs.readFileSync('data/messer-questions.json','utf8'));
+for(const exam of ['A','B','C'])assert.deepEqual(messer.questions.filter(q=>q.exam===exam).map(q=>q.number),Array.from({length:85},(_,i)=>i+6));
 assert.equal(lessonsIndex.lessons.length,16,'Expected 16 indexed course lessons');
 assert.equal(lessonsIndex.textbook.chapters.filter(x=>x.level===1).length,16,'Textbook index includes a link for each lesson');
 const script=[...html.matchAll(/<script>([\s\S]*?)<\/script>/gi)].find(([,code])=>code.includes('function startQuiz('));
@@ -45,10 +47,12 @@ const localStorage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v
 const deferred=[];
 const fetch=(url)=>new Promise(resolve=>deferred.push({url,resolve}));
 const intervals=[];
-function createApp(){const ctx=vm.createContext({document,localStorage,fetch,setInterval:fn=>intervals.push(fn),alert:msg=>{throw Error(msg)},Date,Math,JSON,Blob,URL,console});vm.runInContext(script[1],ctx);return vm.runInContext('({startQuiz,startMockExam,answer,nextQuestion,render,finishQuiz,quiz,startTargetedPractice,setPbqAnswer,questionAnswered,reviewQuiz,returnToQuiz,normalizedQuestions,getState:()=>({session,state,tab})})',ctx)}
-async function flush(){for(let pass=0;pass<8;pass++){while(deferred.length){const {url,resolve}=deferred.shift();resolve({ok:true,json:async()=>url.includes('source-questions')?source:lessonsIndex})}await Promise.resolve();await Promise.resolve();await Promise.resolve()}}
+function createApp(){const ctx=vm.createContext({document,localStorage,fetch,setInterval:fn=>intervals.push(fn),alert:msg=>{throw Error(msg)},Date,Math,JSON,Blob,URL,console});vm.runInContext(script[1],ctx);return vm.runInContext('({startQuiz,startMockExam,answer,nextQuestion,render,finishQuiz,quiz,startTargetedPractice,setPbqAnswer,questionAnswered,reviewQuiz,returnToQuiz,normalizedQuestions,validMesserBank,getMesserBank:()=>messerBank,getState:()=>({session,state,tab})})',ctx)}
+async function flush(){for(let pass=0;pass<8;pass++){while(deferred.length){const {url,resolve}=deferred.shift();resolve({ok:true,json:async()=>url.includes('source-questions')?source:url.includes('messer-questions')?messer:lessonsIndex})}await Promise.resolve();await Promise.resolve();await Promise.resolve()}}
 (async()=>{
  let app=createApp();await flush();
+ assert(app.validMesserBank(messer),'Published Messer bank passes schema validation');
+ assert.equal(app.getMesserBank().length,255,'Published bank autoloads in a fresh browser');
  assert.equal(app.normalizedQuestions().length,20+source.questions.length,'20 starter plus source questions');
  assert(node('view').innerHTML.includes('Study progress'),'Dashboard renders');
  app.startQuiz();
