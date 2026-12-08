@@ -22,3 +22,6 @@ Repository is public. Do not publish restricted course content, private folder l
 - Owner confirmed permission to redistribute the added Professor Messer course notes on 2026-12-07. Security+ Resources links the PDF and searches its text on demand using PDF.js; extracted text stays in session memory.
 
 - The owner explicitly confirmed redistribution permission for the Professor Messer practice exam question bank and asked to publish it on December 8, 2026. The app loads the approved question bank from the repository by default. An optional locally imported bank takes precedence. Active sessions and scores remain private to the browser and separate from the regular quiz.
+
+- Objective review uses the latest scored answer per known question, with less than 75% marked for review and no scored answers marked as untested. Current question keys also resolve old regular history without rewriting it. Related textbook links are reading suggestions, not a complete objectives-to-course mapping. Review-only questions and standalone PBQs do not change the timed mock bank.
+- Security+ progress backups are versioned, local-only JSON and merge validated history and study marks. Regular and Messer histories stay separate. Backup does not carry active sessions, courses, private imports, credentials, or Drive data.

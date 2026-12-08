@@ -55,6 +55,45 @@ const assert=require('node:assert/strict');
    await page.getByRole('button',{name:'History & Export'}).click();
    await page.getByRole('heading',{name:'Quiz history & export'}).waitFor();
    assert.equal(await page.locator('.sub').count()>=2,true,'Quiz history contains both sessions');
+   // Study Next uses past general answers and has a dedicated follow-up drill.
+   const nav=page.getByRole('navigation',{name:'Main navigation'});
+   await nav.getByRole('button',{name:'Study Next',exact:true}).click();
+   await page.getByRole('heading',{name:'Objective review'}).waitFor();
+   await page.getByRole('button',{name:/Not tested \(\d+\)/}).click();
+   await page.getByText('No scored answers yet',{exact:false}).first().waitFor();
+   await page.getByRole('button',{name:'Practice 4.7',exact:true}).click();
+   await page.getByRole('heading',{name:'Objective follow-up drill'}).waitFor();
+   await page.getByText(/Objective 4\.7/).waitFor();
+   await page.locator('button.option').first().click();
+   // The PBQ laboratory leaves the regular active quiz intact.
+   await nav.getByRole('button',{name:'PBQ Practice',exact:true}).click();
+   await page.getByRole('button',{name:'Start Order an incident response'}).click();
+   await page.getByRole('button',{name:'Move earlier: Identify'}).click();
+   await page.getByRole('button',{name:'Check scenario'}).click();
+   await page.getByRole('heading',{name:/[0-5] \/ 5 parts correct/}).waitFor();
+   await page.getByRole('button',{name:'All scenarios'}).click();
+   await page.getByRole('button',{name:'Start Choose access controls'}).click();
+   await page.getByLabel('Payroll clerk').selectOption('1');
+   await page.getByLabel('Payroll manager').selectOption('0');
+   await page.getByLabel('Auditor').selectOption('2');
+   await page.getByRole('button',{name:'Check scenario'}).click();
+   await page.getByRole('heading',{name:'3 / 3 parts correct'}).waitFor();
+   await nav.getByRole('button',{name:'Practice Quiz',exact:true}).click();
+   await page.getByRole('heading',{name:'Objective follow-up drill'}).waitFor();
+   // End the follow-up using the normal review-and-submit flow.
+   await page.getByRole('button',{name:'Next question'}).click();
+   await page.locator('button.option').first().click();
+   await page.getByRole('button',{name:'Finish quiz'}).click();
+   page.once('dialog',dialog=>dialog.accept());
+   await page.getByRole('button',{name:'Submit quiz'}).click();
+   await page.getByRole('heading',{name:'Quiz complete'}).waitFor();
+   await nav.getByRole('button',{name:'History & Export'}).click();
+   const saveFile=page.waitForEvent('download');
+   await page.getByRole('button',{name:'Download progress backup'}).click();
+   const downloaded=await saveFile;
+   await page.getByLabel('Choose a backup to restore').setInputFiles(await downloaded.path());
+   await page.getByRole('button',{name:'Merge backup'}).click();
+   await page.getByText(/Restored 0 regular quiz sessions/).waitFor();
    // Verify local-only Messer import, grading, reload and independent history.
    await page.getByRole('button',{name:'Messer Practice Quiz',exact:true}).click();
    await page.getByText('255 questions loaded',{exact:true}).waitFor();

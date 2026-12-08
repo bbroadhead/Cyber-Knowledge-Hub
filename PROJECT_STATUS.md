@@ -51,3 +51,9 @@ Read AGENTS.md and PROJECT_CONTEXT.md, compare latest commits against this check
 - After the owner confirmed redistribution permission for these practice exams specifically, committed the exact 255-question import as `data/messer-questions.json` and restored automatic loading. This supersedes the earlier private-import-only handoff.
 - Retained optional local imports, existing quiz progress and separate history. No user score or other local data is published.
 - Added static and Chromium tests for a fresh browser loading and starting the published bank without an import.
+
+## 2026-12-08 — Study Next, PBQ practice and progress backup
+- Added objective tags to the regular question set without replacing its questions or source references. The objective review uses 12 additional original questions to cover gaps without changing the regular or timed-mock pools. Related textbook suggestions reference the existing verified PDF index.
+- Added a separate PBQ laboratory using the three existing mock scenarios and two original interactive ones. Active mocks with PBQs now validate correctly when resuming after a reload.
+- Added portable Security+ quiz history and marks, including separate Messer results. Restore previews the file and merges local data without including imported questions, active quizzes, CNAB, or OAuth data.
+- Verification: static tests cover objective categorization, prior-question exclusion, scenario scoring, backup deduplication and validation, and mock resumption. Mobile Chromium verified export/restore between separate profiles. No native Safari or Drive authorization test.

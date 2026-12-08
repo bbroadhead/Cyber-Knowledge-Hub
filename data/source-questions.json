@@ -6,6 +6,7 @@
       "lesson": 1,
       "domain": 1,
       "prompt": "A record is changed without permission. Which information-security property was violated?",
+      "objective": "1.2",
       "options": [
         "Integrity",
         "Availability",
@@ -20,6 +21,7 @@
       "lesson": 2,
       "domain": 2,
       "prompt": "A threat actor already has authorized access to an organization. Which attribute best describes the actor?",
+      "objective": "2.1",
       "options": [
         "Internal",
         "External",
@@ -34,6 +36,7 @@
       "lesson": 3,
       "domain": 1,
       "prompt": "Which key decrypts data that was encrypted with the recipient's public key?",
+      "objective": "1.4",
       "options": [
         "The matching private key",
         "A different public key",
@@ -48,6 +51,7 @@
       "lesson": 4,
       "domain": 4,
       "prompt": "Which pair meets the slide's definition of multifactor authentication?",
+      "objective": "4.6",
       "options": [
         "Password and physical token",
         "Password and PIN",
@@ -62,6 +66,7 @@
       "lesson": 5,
       "domain": 3,
       "prompt": "Which network design groups systems with the same access-control requirements?",
+      "objective": "3.2",
       "options": [
         "Security zones",
         "A flat broadcast domain",
@@ -76,6 +81,7 @@
       "lesson": 6,
       "domain": 3,
       "prompt": "Which cloud document clarifies what the customer and provider must each secure?",
+      "objective": "3.1",
       "options": [
         "Responsibility matrix",
         "Routing table",
@@ -90,6 +96,7 @@
       "lesson": 7,
       "domain": 3,
       "prompt": "Which technology is specifically listed for tracking mobile assets?",
+      "objective": "4.2",
       "options": [
         "Mobile Device Management",
         "A print server",
@@ -104,6 +111,7 @@
       "lesson": 8,
       "domain": 2,
       "prompt": "Which description best fits a zero-day vulnerability?",
+      "objective": "2.3",
       "options": [
         "A previously unknown software or hardware flaw",
         "A patch installed on release day",
@@ -118,6 +126,7 @@
       "lesson": 9,
       "domain": 3,
       "prompt": "Which organization is named as a source of secure configuration benchmarks?",
+      "objective": "4.1",
       "options": [
         "Center for Internet Security",
         "World Trade Organization",
@@ -132,6 +141,7 @@
       "lesson": 10,
       "domain": 4,
       "prompt": "Which capability is explicitly included under advanced endpoint protection?",
+      "objective": "4.5",
       "options": [
         "Endpoint Detection and Response",
         "Unrestricted local administrator rights",
@@ -146,6 +156,7 @@
       "lesson": 11,
       "domain": 3,
       "prompt": "According to the Transport Layer Security slide, which TLS versions should be used?",
+      "objective": "4.1",
       "options": [
         "TLS 1.2 or newer",
         "SSL 2.0 only",
@@ -160,6 +171,7 @@
       "lesson": 12,
       "domain": 4,
       "prompt": "Which activity is identified as part of incident response preparation?",
+      "objective": "4.8",
       "options": [
         "Establishing a response team and triage process",
         "Deleting evidence before collection",
@@ -174,6 +186,7 @@
       "lesson": 13,
       "domain": 2,
       "prompt": "Which malicious software type is concealed inside a seemingly benign program?",
+      "objective": "2.4",
       "options": [
         "Trojan",
         "Worm",
@@ -188,6 +201,7 @@
       "lesson": 14,
       "domain": 5,
       "prompt": "Which governance document provides step-by-step instructions and checklists?",
+      "objective": "5.1",
       "options": [
         "Procedure",
         "Guideline",
@@ -202,6 +216,7 @@
       "lesson": 15,
       "domain": 5,
       "prompt": "What does inherent risk represent?",
+      "objective": "5.2",
       "options": [
         "Risk before mitigation",
         "Risk remaining after mitigation",
@@ -216,6 +231,7 @@
       "lesson": 16,
       "domain": 5,
       "prompt": "What term describes legal jurisdiction requirements affecting where data is processed or stored?",
+      "objective": "3.3",
       "options": [
         "Data sovereignty",
         "Network segmentation",
@@ -231,6 +247,7 @@
       "domain": 1,
       "slide": 13,
       "prompt": "Which control type substitutes for a principal security control?",
+      "objective": "1.1",
       "options": [
         "Compensating",
         "Detective",
@@ -245,6 +262,7 @@
       "domain": 2,
       "slide": 10,
       "prompt": "A contractor with authorized access unintentionally exposes data because of weak security awareness. How is this threat classified?",
+      "objective": "2.1",
       "options": [
         "Unintentional insider",
         "Nation-state actor",
@@ -259,6 +277,7 @@
       "domain": 1,
       "slide": 9,
       "prompt": "Which combination underlies a digital signature?",
+      "objective": "1.4",
       "options": [
         "Public-key cryptography and hashing",
         "Symmetric encryption and compression",
@@ -273,6 +292,7 @@
       "domain": 4,
       "slide": 8,
       "prompt": "Which biometric metric describes rejecting a legitimate user?",
+      "objective": "4.6",
       "options": [
         "False Rejection Rate",
         "False Acceptance Rate",
@@ -287,6 +307,7 @@
       "domain": 3,
       "slide": 10,
       "prompt": "Which protocol allows switches to implement EAP over LAN?",
+      "objective": "3.2",
       "options": [
         "IEEE 802.1X",
         "SMTP",
@@ -301,6 +322,7 @@
       "domain": 3,
       "slide": 8,
       "prompt": "Under the cloud responsibility matrix, who manages user identities and cloud resource access controls?",
+      "objective": "3.1",
       "options": [
         "Cloud service customer",
         "Internet service provider",
@@ -315,6 +337,7 @@
       "domain": 3,
       "slide": 9,
       "prompt": "Which action is explicitly included in secure asset disposal?",
+      "objective": "4.2",
       "options": [
         "Sanitization",
         "Disabling monitoring",
@@ -329,6 +352,7 @@
       "domain": 2,
       "slide": 8,
       "prompt": "What is sideloading?",
+      "objective": "2.3",
       "options": [
         "Installing apps outside the official app store",
         "Encrypting a system drive",
@@ -343,6 +367,7 @@
       "domain": 3,
       "slide": 10,
       "prompt": "What is the primary purpose of network access control?",
+      "objective": "4.5",
       "options": [
         "Authenticate users or devices before network access",
         "Encrypt every backup",
@@ -357,6 +382,7 @@
       "domain": 4,
       "slide": 8,
       "prompt": "What is a data diode intended to enforce?",
+      "objective": "3.2",
       "options": [
         "One-directional data flow",
         "Unlimited bidirectional routing",
@@ -371,6 +397,7 @@
       "domain": 3,
       "slide": 10,
       "prompt": "Which DNS record type is used to publish SPF information?",
+      "objective": "4.5",
       "options": [
         "TXT",
         "AAAA only",
@@ -385,6 +412,7 @@
       "domain": 4,
       "slide": 11,
       "prompt": "Which technique is explicitly included in the incident-response lessons-learned phase?",
+      "objective": "4.8",
       "options": [
         "Five whys root cause analysis",
         "Deleting incident logs",
@@ -399,6 +427,7 @@
       "domain": 2,
       "slide": 9,
       "prompt": "Which malware category can replace key system files and purge logs?",
+      "objective": "2.4",
       "options": [
         "Rootkit",
         "Adware only",
@@ -413,6 +442,7 @@
       "domain": 5,
       "slide": 9,
       "prompt": "Which is a data governance role listed in the lesson?",
+      "objective": "5.1",
       "options": [
         "Custodian",
         "Packet repeater",
@@ -427,6 +457,7 @@
       "domain": 5,
       "slide": 10,
       "prompt": "Which metric describes the targeted time to restore a critical service?",
+      "objective": "3.4",
       "options": [
         "Recovery Time Objective",
         "Recovery Point Objective",
@@ -441,6 +472,7 @@
       "domain": 5,
       "slide": 9,
       "prompt": "Which consequence of a data breach is explicitly listed in the lesson?",
+      "objective": "5.4",
       "options": [
         "Identity theft",
         "Guaranteed immunity from fines",
@@ -455,6 +487,7 @@
       "domain": 1,
       "slide": 12,
       "prompt": "A security analyst wants a control that identifies an intrusion after it occurs, rather than blocking access beforehand. Which functional control should they select?",
+      "objective": "1.1",
       "options": [
         "Detective",
         "Preventive",
@@ -470,6 +503,7 @@
       "domain": 2,
       "slide": 8,
       "prompt": "A well-funded group with military intelligence backing conducts a long-running espionage campaign. Which threat actor best matches this scenario?",
+      "objective": "2.1",
       "options": [
         "Nation-state/APT",
         "Unintentional insider",
@@ -485,6 +519,7 @@
       "domain": 1,
       "slide": 8,
       "prompt": "An administrator needs to check whether a downloaded file changed without recovering the original file contents. Which mechanism best fits?",
+      "objective": "1.4",
       "options": [
         "Cryptographic hash",
         "Asymmetric decryption",
@@ -500,6 +535,7 @@
       "domain": 4,
       "slide": 10,
       "prompt": "A company proposes sending login verification codes by SMS. Which limitation should the team explicitly consider?",
+      "objective": "4.6",
       "options": [
         "The code can be intercepted",
         "SMS requires a hardware security key",
@@ -515,6 +551,7 @@
       "domain": 3,
       "slide": 11,
       "prompt": "A laboratory must keep a sensitive group of computers disconnected from every other network. Which approach is most appropriate?",
+      "objective": "3.2",
       "options": [
         "Physical isolation (air gap)",
         "Public wireless access",
@@ -530,6 +567,7 @@
       "domain": 3,
       "slide": 7,
       "prompt": "A cloud provider secures its datacenter hardware, but a customer accidentally grants public access to cloud resources. Which party is responsible for configuring resource access controls?",
+      "objective": "3.1",
       "options": [
         "The customer",
         "The datacenter landlord",
@@ -545,6 +583,7 @@
       "domain": 3,
       "slide": 6,
       "prompt": "An organization needs to recover critical data after a storage failure. Which capability should be planned and tested?",
+      "objective": "3.4",
       "options": [
         "Data backups",
         "Disabling asset tracking",
@@ -560,6 +599,7 @@
       "domain": 2,
       "slide": 6,
       "prompt": "A new cloud service is deployed with its vendor's default settings, unintentionally exposing a service. What vulnerability class best describes the issue?",
+      "objective": "2.3",
       "options": [
         "Misconfiguration",
         "Zero-day exclusively",
@@ -575,6 +615,7 @@
       "domain": 3,
       "slide": 4,
       "prompt": "A security team wants to deploy and measure compliance with secure configuration baselines across many systems. Which tool family is directly relevant?",
+      "objective": "4.1",
       "options": [
         "Configuration management and SCAP tools",
         "Consumer media players",
@@ -590,6 +631,7 @@
       "domain": 4,
       "slide": 6,
       "prompt": "An endpoint user needs access to one folder but not administrator privileges. Which security principle should govern the permissions?",
+      "objective": "4.6",
       "options": [
         "Least privilege",
         "Implicit trust",
@@ -605,6 +647,7 @@
       "domain": 3,
       "slide": 9,
       "prompt": "An email administrator discovers that an SMTP server accepts mail for unrelated domains and forwards it onward. What misconfiguration is described?",
+      "objective": "4.5",
       "options": [
         "Open relay",
         "Encrypted mailbox",
@@ -620,6 +663,7 @@
       "domain": 4,
       "slide": 9,
       "prompt": "An incident response team isolates an affected subnet while preserving evidence. Which response phase does this most closely match?",
+      "objective": "4.8",
       "options": [
         "Containment",
         "Preparation",
@@ -635,6 +679,7 @@
       "domain": 2,
       "slide": 10,
       "prompt": "Files across a workstation are encrypted by malware and a payment demand appears. Which malware type is most directly indicated?",
+      "objective": "2.4",
       "options": [
         "Crypto-ransomware",
         "Adware",
@@ -650,6 +695,7 @@
       "domain": 5,
       "slide": 5,
       "prompt": "An operations team needs a repeatable checklist that specifies each step for handling an approved security task. Which governance document is most appropriate?",
+      "objective": "5.1",
       "options": [
         "Procedure",
         "Flexible guideline",
@@ -665,6 +711,7 @@
       "domain": 5,
       "slide": 7,
       "prompt": "After applying safeguards, management reviews the remaining exposure. What risk term describes the amount left?",
+      "objective": "5.2",
       "options": [
         "Residual risk",
         "Inherent risk",
@@ -680,6 +727,7 @@
       "domain": 5,
       "slide": 8,
       "prompt": "A person asks an organization to erase their personal information under an applicable privacy law. Which concept is most relevant?",
+      "objective": "5.4",
       "options": [
         "Right to be forgotten",
         "Network segmentation",
@@ -694,6 +742,7 @@
       "lesson": 1,
       "domain": 1,
       "prompt": "Which security-control category relies on a person to implement it?",
+      "objective": "1.1",
       "options": [
         "Operational",
         "Technical",
@@ -708,6 +757,7 @@
       "lesson": 2,
       "domain": 2,
       "prompt": "An attacker demands payment to avoid releasing stolen information. Which motivation is represented?",
+      "objective": "2.1",
       "options": [
         "Financial extortion",
         "Accidental error",
@@ -722,6 +772,7 @@
       "lesson": 3,
       "domain": 1,
       "prompt": "Why is symmetric encryption commonly used for large volumes of data?",
+      "objective": "1.4",
       "options": [
         "It needs no key",
         "It is fast for bulk encryption",
@@ -736,6 +787,7 @@
       "lesson": 4,
       "domain": 4,
       "prompt": "What protects a password manager's stored credential vault?",
+      "objective": "4.6",
       "options": [
         "A master password",
         "A public DNS record",
@@ -750,6 +802,7 @@
       "lesson": 5,
       "domain": 3,
       "prompt": "Why do campus networks limit the size of broadcast domains?",
+      "objective": "3.2",
       "options": [
         "To support segmentation",
         "To remove all routers",
@@ -764,6 +817,7 @@
       "lesson": 6,
       "domain": 3,
       "prompt": "What describes the division of cloud security duties between customer and provider?",
+      "objective": "3.1",
       "options": [
         "Responsibility matrix",
         "Firewall rule list",
@@ -778,6 +832,7 @@
       "lesson": 7,
       "domain": 3,
       "prompt": "Which system is specifically named for tracking configuration items and assets?",
+      "objective": "4.2",
       "options": [
         "Configuration Management Database (CMDB)",
         "Content delivery network",
@@ -792,6 +847,7 @@
       "lesson": 8,
       "domain": 2,
       "prompt": "Which practice is highlighted as a common source of misconfiguration vulnerabilities?",
+      "objective": "2.3",
       "options": [
         "Leaving default configurations in place",
         "Using approved change control",
@@ -806,6 +862,7 @@
       "lesson": 9,
       "domain": 4,
       "prompt": "Which organization publishes security configuration benchmarks mentioned in the lesson?",
+      "objective": "4.1",
       "options": [
         "Center for Internet Security (CIS)",
         "Internet Assigned Numbers Authority",
@@ -820,6 +877,7 @@
       "lesson": 10,
       "domain": 4,
       "prompt": "Which endpoint technology focuses on detecting and responding to endpoint activity?",
+      "objective": "4.5",
       "options": [
         "EDR",
         "DNS",
@@ -834,6 +892,7 @@
       "lesson": 11,
       "domain": 3,
       "prompt": "Which TLS versions does the lesson recommend using?",
+      "objective": "4.1",
       "options": [
         "TLS 1.2 or newer",
         "SSL 2.0 only",
@@ -848,6 +907,7 @@
       "lesson": 12,
       "domain": 4,
       "prompt": "Why might an incident-response team use out-of-band communication?",
+      "objective": "4.8",
       "options": [
         "To avoid alerting an intruder",
         "To skip stakeholder notification",
@@ -862,6 +922,7 @@
       "lesson": 13,
       "domain": 2,
       "prompt": "Which technique is associated with fileless malware in the lesson?",
+      "objective": "2.4",
       "options": [
         "Using built-in scripting tools",
         "Requiring an executable file on disk",
@@ -876,6 +937,7 @@
       "lesson": 14,
       "domain": 5,
       "prompt": "What is the main purpose of a security procedure?",
+      "objective": "5.1",
       "options": [
         "Provide repeatable step-by-step instructions",
         "Set a vague organizational vision",
@@ -890,6 +952,7 @@
       "lesson": 15,
       "domain": 5,
       "prompt": "Which set contains the four risk responses named in the lesson?",
+      "objective": "5.2",
       "options": [
         "Avoid, accept, mitigate, transfer",
         "Encrypt, hash, sign, rotate",
@@ -904,6 +967,7 @@
       "lesson": 16,
       "domain": 5,
       "prompt": "What is data sovereignty concerned with?",
+      "objective": "3.3",
       "options": [
         "Jurisdictional restrictions on where data is stored and processed",
         "Password expiration timing",
@@ -918,6 +982,7 @@
       "lesson": 1,
       "domain": 1,
       "prompt": "A security analyst discovers that an unauthorized user read a confidential personnel file, but the file was not changed. Which security objective was compromised?",
+      "objective": "1.2",
       "options": [
         "Confidentiality",
         "Integrity",
@@ -933,6 +998,7 @@
       "lesson": 2,
       "domain": 2,
       "prompt": "A contractor with valid credentials abuses access to copy sensitive records. Which threat-actor attribute best fits this situation?",
+      "objective": "2.1",
       "options": [
         "Internal access",
         "External unauthenticated access",
@@ -948,6 +1014,7 @@
       "lesson": 3,
       "domain": 1,
       "prompt": "A team needs to encrypt several terabytes of archived data efficiently using one protected shared secret. Which approach best matches the lesson?",
+      "objective": "1.4",
       "options": [
         "Symmetric encryption",
         "Public-key encryption for every block",
@@ -963,6 +1030,7 @@
       "lesson": 4,
       "domain": 4,
       "prompt": "An employee signs in using a password and then enters a PIN. Which issue should the security team recognize?",
+      "objective": "4.6",
       "options": [
         "Both are knowledge factors",
         "They represent two distinct factor categories",
@@ -978,6 +1046,7 @@
       "lesson": 5,
       "domain": 3,
       "prompt": "A network engineer wants the same logical IP subnet to be independent of which physical switch port a workstation uses. What should be configured?",
+      "objective": "3.2",
       "options": [
         "VLAN-based logical topology",
         "Longer encryption keys",
@@ -993,6 +1062,7 @@
       "lesson": 6,
       "domain": 3,
       "prompt": "A cloud migration team is unsure whether the provider or the customer must implement a specific security control. What should it consult first?",
+      "objective": "3.1",
       "options": [
         "The cloud responsibility matrix",
         "The physical cabling map",
@@ -1008,6 +1078,7 @@
       "lesson": 7,
       "domain": 3,
       "prompt": "A ransomware recovery plan requires services to resume quickly at an alternate site. Which backup capability is most relevant?",
+      "objective": "3.4",
       "options": [
         "Replication and instant recovery",
         "Manual inventory alone",
@@ -1023,6 +1094,7 @@
       "lesson": 8,
       "domain": 2,
       "prompt": "A previously unknown software flaw is being exploited before the vendor has had time to prepare a fix. How should the flaw be classified?",
+      "objective": "2.3",
       "options": [
         "Zero-day vulnerability",
         "Approved configuration baseline",
@@ -1038,6 +1110,7 @@
       "lesson": 9,
       "domain": 4,
       "prompt": "A new router arrives with factory credentials and unnecessary management features enabled. What is the best initial hardening action?",
+      "objective": "4.1",
       "options": [
         "Change default credentials and disable unnecessary features",
         "Disable all audit logs",
@@ -1053,6 +1126,7 @@
       "lesson": 10,
       "domain": 4,
       "prompt": "An endpoint team needs to enforce file permissions and approved application execution consistently. Which principle is central to its configuration?",
+      "objective": "2.5",
       "options": [
         "Least privilege",
         "Unrestricted access",
@@ -1068,6 +1142,7 @@
       "lesson": 11,
       "domain": 3,
       "prompt": "A legacy web server still negotiates TLS 1.0. Which change aligns with the course guidance?",
+      "objective": "4.1",
       "options": [
         "Disable older protocols and require TLS 1.2 or newer",
         "Enable SSL 2.0 for compatibility",
@@ -1083,6 +1158,7 @@
       "lesson": 12,
       "domain": 4,
       "prompt": "An incident-response team suspects an intruder is monitoring internal chat. Which communication approach should it use for sensitive coordination?",
+      "objective": "4.8",
       "options": [
         "Out-of-band communications",
         "The suspected compromised chat",
@@ -1098,6 +1174,7 @@
       "lesson": 13,
       "domain": 2,
       "prompt": "An attacker executes malicious commands through built-in scripting tools without dropping a conventional executable. Which technique does this suggest?",
+      "objective": "2.4",
       "options": [
         "Fileless living-off-the-land activity",
         "Only boot-sector infection",
@@ -1113,6 +1190,7 @@
       "lesson": 14,
       "domain": 5,
       "prompt": "A SOC manager wants analysts to follow the same sequence of actions during an alert investigation. What should the manager publish?",
+      "objective": "5.1",
       "options": [
         "A step-by-step procedure or playbook",
         "An informal rumor",
@@ -1128,6 +1206,7 @@
       "lesson": 15,
       "domain": 5,
       "prompt": "An organization buys insurance to shift part of the financial impact of a cyber incident. Which risk response does this represent?",
+      "objective": "5.2",
       "options": [
         "Transfer",
         "Avoid",
@@ -1143,6 +1222,7 @@
       "lesson": 16,
       "domain": 5,
       "prompt": "A company is told that regulated customer data must remain stored and processed inside a particular country. Which concept governs this requirement?",
+      "objective": "3.3",
       "options": [
         "Data sovereignty",
         "Password complexity",
@@ -1158,6 +1238,7 @@
       "lesson": 1,
       "domain": 1,
       "prompt": "A security team deploys a control directly within an operating system to enforce access restrictions. Which control category applies?",
+      "objective": "1.1",
       "options": [
         "Technical",
         "Managerial",
@@ -1173,6 +1254,7 @@
       "lesson": 1,
       "domain": 1,
       "prompt": "An intrusion detection sensor alerts analysts while an attacker is attempting access. What functional control type is it?",
+      "objective": "1.1",
       "options": [
         "Detective",
         "Corrective",
@@ -1188,6 +1270,7 @@
       "lesson": 1,
       "domain": 1,
       "prompt": "An organization uses an alternative safeguard because its primary mandated control cannot be implemented. What is this called?",
+      "objective": "1.1",
       "options": [
         "Compensating control",
         "Preventive control",
@@ -1203,6 +1286,7 @@
       "lesson": 2,
       "domain": 2,
       "prompt": "An attacker steals customer records and demands payment to prevent their release. Which motivation best matches this behavior?",
+      "objective": "2.1",
       "options": [
         "Financial extortion",
         "Political whistleblowing",
@@ -1218,6 +1302,7 @@
       "lesson": 2,
       "domain": 2,
       "prompt": "An employee installs an unauthorized cloud service without understanding its security implications. Which insider-risk concept fits?",
+      "objective": "2.1",
       "options": [
         "Shadow IT",
         "Nation-state espionage",
@@ -1233,6 +1318,7 @@
       "lesson": 2,
       "domain": 2,
       "prompt": "A penetration tester inventories all externally reachable applications and network ports. What is being identified?",
+      "objective": "2.2",
       "options": [
         "Attack surface",
         "Keyspace",
@@ -1248,6 +1334,7 @@
       "lesson": 2,
       "domain": 2,
       "prompt": "An attacker leaves infected removable drives where employees might pick them up. Which vector is being used?",
+      "objective": "2.2",
       "options": [
         "Lure-based drop attack",
         "Certificate revocation",
@@ -1263,6 +1350,7 @@
       "lesson": 2,
       "domain": 2,
       "prompt": "A victim is redirected to a fraudulent website after DNS records are spoofed. Which technique is illustrated?",
+      "objective": "2.2",
       "options": [
         "Pharming",
         "Whaling",
@@ -1278,6 +1366,7 @@
       "lesson": 2,
       "domain": 2,
       "prompt": "A malicious site uses a nearly identical domain spelling to a trusted organization's site. What is the technique?",
+      "objective": "2.2",
       "options": [
         "Typosquatting",
         "Key escrow",
@@ -1293,6 +1382,7 @@
       "lesson": 3,
       "domain": 1,
       "prompt": "A company needs to encrypt a very large backup efficiently using a shared secret key. Which approach best fits?",
+      "objective": "1.4",
       "options": [
         "Symmetric encryption",
         "Asymmetric encryption for every block",
@@ -1308,6 +1398,7 @@
       "lesson": 3,
       "domain": 1,
       "prompt": "What is the principal brute-force benefit of increasing a cryptographic key's bit length?",
+      "objective": "1.4",
       "options": [
         "A larger keyspace",
         "A shorter ciphertext",
@@ -1323,6 +1414,7 @@
       "lesson": 3,
       "domain": 1,
       "prompt": "A security engineer needs a one-way digest to detect file changes. Which cryptographic operation best matches?",
+      "objective": "1.4",
       "options": [
         "Hashing",
         "Decryption",
@@ -1338,6 +1430,7 @@
       "lesson": 3,
       "domain": 1,
       "prompt": "A sender needs recipients to verify message integrity and origin and support non-repudiation. Which mechanism is appropriate?",
+      "objective": "1.4",
       "options": [
         "Digital signature",
         "Symmetric encryption alone",
@@ -1353,6 +1446,7 @@
       "lesson": 3,
       "domain": 1,
       "prompt": "What does a digital certificate contain to associate a subject with cryptographic identity?",
+      "objective": "1.4",
       "options": [
         "The subject's public key",
         "The subject's private key",
@@ -1368,6 +1462,7 @@
       "lesson": 3,
       "domain": 1,
       "prompt": "During a certificate signing request, which item must remain with the applicant rather than being sent to the CA?",
+      "objective": "1.4",
       "options": [
         "Private key",
         "Public key",
@@ -1383,6 +1478,7 @@
       "lesson": 3,
       "domain": 1,
       "prompt": "A TLS certificate needs to identify several hostnames. Which certificate field is designed for this?",
+      "objective": "1.4",
       "options": [
         "Subject Alternative Name",
         "Certificate serial number",
@@ -1398,6 +1494,7 @@
       "lesson": 3,
       "domain": 1,
       "prompt": "A client wants to check the current status of one certificate per request. Which protocol is designed for this?",
+      "objective": "1.4",
       "options": [
         "OCSP",
         "SMTP",
@@ -1413,6 +1510,7 @@
       "lesson": 3,
       "domain": 1,
       "prompt": "Which technology provides a dedicated hardware cryptoprocessor for protecting cryptographic keys?",
+      "objective": "1.4",
       "options": [
         "Hardware Security Module",
         "Software load balancer",
@@ -1428,6 +1526,7 @@
       "lesson": 3,
       "domain": 1,
       "prompt": "An organization places archived recovery keys with a trusted third party. Which practice is this?",
+      "objective": "1.4",
       "options": [
         "Key escrow",
         "Key stretching",
@@ -1443,6 +1542,7 @@
       "lesson": 2,
       "domain": 2,
       "prompt": "A caller invents a detailed emergency scenario to persuade a help desk to reset another person's account. What social engineering method is central?",
+      "objective": "2.2",
       "options": [
         "Pretexting",
         "Cryptanalysis",
@@ -1458,6 +1558,7 @@
       "lesson": 12,
       "domain": 4,
       "prompt": "During an active intrusion, why should responders use an out-of-band communication channel?",
+      "objective": "4.8",
       "options": [
         "To avoid alerting the intruder",
         "To eliminate the need for a response plan",
@@ -1473,6 +1574,7 @@
       "lesson": 12,
       "domain": 4,
       "prompt": "An analyst categorizes a detected incident based on its impact and scope. Which incident response phase is this?",
+      "objective": "4.8",
       "options": [
         "Analysis",
         "Recovery",
@@ -1488,6 +1590,7 @@
       "lesson": 12,
       "domain": 4,
       "prompt": "A response team separates compromised endpoints from other systems to stop further spread. Which phase is this?",
+      "objective": "4.8",
       "options": [
         "Containment",
         "Eradication",
@@ -1503,6 +1606,7 @@
       "lesson": 12,
       "domain": 4,
       "prompt": "A facilitator presents an incident scenario and participants discuss responses without touching live systems. Which exercise is this?",
+      "objective": "4.8",
       "options": [
         "Tabletop exercise",
         "Live red-team simulation",
@@ -1518,6 +1622,7 @@
       "lesson": 12,
       "domain": 4,
       "prompt": "An investigator must prioritize volatile evidence on a running computer. Which should be collected before persistent disk data?",
+      "objective": "4.8",
       "options": [
         "RAM and CPU state",
         "Archival backup tapes",
@@ -1533,6 +1638,7 @@
       "lesson": 13,
       "domain": 2,
       "prompt": "Malicious code runs in memory and abuses built-in scripting tools rather than relying on a conventional executable file. Which description best fits?",
+      "objective": "2.4",
       "options": [
         "Fileless malware",
         "Boot-sector virus",
@@ -1548,6 +1654,7 @@
       "lesson": 13,
       "domain": 2,
       "prompt": "A compromised workstation receives remote commands from an attacker's control infrastructure. Which malware capability is implicated?",
+      "objective": "2.4",
       "options": [
         "Remote access trojan/backdoor",
         "Data classification",
@@ -1563,6 +1670,7 @@
       "lesson": 13,
       "domain": 2,
       "prompt": "Malware replaces system utilities and purges log files to conceal itself. Which malware category is most consistent?",
+      "objective": "2.4",
       "options": [
         "Rootkit",
         "Adware",
@@ -1578,6 +1686,7 @@
       "lesson": 13,
       "domain": 2,
       "prompt": "An unauthorized program silently uses workstation resources to mine cryptocurrency. Which activity is occurring?",
+      "objective": "2.4",
       "options": [
         "Cryptojacking",
         "Data escrow",
@@ -1593,6 +1702,7 @@
       "lesson": 13,
       "domain": 2,
       "prompt": "Many compromised hosts are centrally coordinated to overwhelm a public service with traffic. What is this?",
+      "objective": "2.4",
       "options": [
         "Distributed denial-of-service attack",
         "Single-host port scan",
@@ -1608,6 +1718,7 @@
       "lesson": 14,
       "domain": 5,
       "prompt": "A document offers flexible recommendations for how a department should perform its work. What type of governance document is it?",
+      "objective": "5.1",
       "options": [
         "Guideline",
         "Mandatory policy",
@@ -1623,6 +1734,7 @@
       "lesson": 14,
       "domain": 5,
       "prompt": "A team needs repeatable step-by-step instructions for onboarding and offboarding users. Which document fits best?",
+      "objective": "5.1",
       "options": [
         "Procedure",
         "Risk appetite statement",
@@ -1638,6 +1750,7 @@
       "lesson": 14,
       "domain": 5,
       "prompt": "A planned security change may disrupt a critical service. Which artifact provides a defined way to reverse the deployment?",
+      "objective": "1.3",
       "options": [
         "Backout plan",
         "Threat actor profile",
@@ -1653,6 +1766,7 @@
       "lesson": 14,
       "domain": 5,
       "prompt": "A team needs a historical record of modifications to security diagrams and code. Which practice supports this?",
+      "objective": "1.3",
       "options": [
         "Version control",
         "Risk transfer",
@@ -1668,6 +1782,7 @@
       "lesson": 15,
       "domain": 5,
       "prompt": "A risk analyst assigns monetary values to estimated potential losses. Which method is being used?",
+      "objective": "5.2",
       "options": [
         "Quantitative risk analysis",
         "Qualitative risk analysis",
@@ -1683,6 +1798,7 @@
       "lesson": 15,
       "domain": 5,
       "prompt": "A risk assessment reports exposure before any safeguards have been applied. Which risk level is this?",
+      "objective": "5.2",
       "options": [
         "Inherent risk",
         "Residual risk",
@@ -1698,6 +1814,7 @@
       "lesson": 15,
       "domain": 5,
       "prompt": "After new safeguards are implemented, an organization still faces some exposure. What is that remaining exposure called?",
+      "objective": "5.2",
       "options": [
         "Residual risk",
         "Inherent risk",
@@ -1713,6 +1830,7 @@
       "lesson": 15,
       "domain": 5,
       "prompt": "A contract allows a customer to examine a supplier's compliance controls. Which provision supports this?",
+      "objective": "5.3",
       "options": [
         "Right-to-audit clause",
         "Nondisclosure exception",
@@ -1728,6 +1846,7 @@
       "lesson": 16,
       "domain": 5,
       "prompt": "A law requires regulated information to remain on systems physically located within a particular jurisdiction. Which concept applies?",
+      "objective": "3.3",
       "options": [
         "Data sovereignty",
         "Data deduplication",
@@ -1743,6 +1862,7 @@
       "lesson": 16,
       "domain": 5,
       "prompt": "An organization automatically identifies sensitive data and prevents unauthorized transfers. Which control is designed for this?",
+      "objective": "4.5",
       "options": [
         "Data loss prevention",
         "Network address translation",
@@ -1758,6 +1878,7 @@
       "lesson": 4,
       "domain": 2,
       "prompt": "A user enters a password and answers a second knowledge-based security question. Why does this not qualify as multifactor authentication?",
+      "objective": "4.6",
       "options": [
         "Both checks use the knowledge factor",
         "Both checks use the possession factor",
@@ -1773,6 +1894,7 @@
       "lesson": 4,
       "domain": 2,
       "prompt": "A biometric reader frequently rejects legitimate enrolled employees. Which metric captures this problem?",
+      "objective": "4.6",
       "options": [
         "False rejection rate",
         "False acceptance rate",
@@ -1788,6 +1910,7 @@
       "lesson": 4,
       "domain": 2,
       "prompt": "An organization replaces passwords with an authenticator that holds a private key and requires a local PIN. Which design is being used?",
+      "objective": "4.6",
       "options": [
         "Passwordless authentication",
         "Shared-password federation",
@@ -1803,6 +1926,7 @@
       "lesson": 5,
       "domain": 3,
       "prompt": "A company groups public-facing servers separately from internal file servers because their access requirements differ. What is being created?",
+      "objective": "3.2",
       "options": [
         "Security zones",
         "A single broadcast domain",
@@ -1818,6 +1942,7 @@
       "lesson": 5,
       "domain": 3,
       "prompt": "A switch requires a workstation to authenticate before its network port provides access. Which mechanism supports this?",
+      "objective": "3.2",
       "options": [
         "IEEE 802.1X",
         "Network address translation",
@@ -1833,6 +1958,7 @@
       "lesson": 5,
       "domain": 3,
       "prompt": "A sensitive standalone system has no network connection to other systems. Which isolation approach is this?",
+      "objective": "3.2",
       "options": [
         "Air gap",
         "Virtual LAN trunk",
@@ -1848,6 +1974,7 @@
       "lesson": 6,
       "domain": 3,
       "prompt": "A team is uncertain which cloud security tasks belong to the provider and which belong to the customer. Which artifact clarifies this?",
+      "objective": "3.1",
       "options": [
         "Shared responsibility matrix",
         "Firewall deny log",
@@ -1863,6 +1990,7 @@
       "lesson": 6,
       "domain": 3,
       "prompt": "In a cloud deployment, who is identified in the course material as responsible for configuring user access controls?",
+      "objective": "3.1",
       "options": [
         "Cloud service customer",
         "Physical datacenter landlord",
@@ -1878,6 +2006,7 @@
       "lesson": 6,
       "domain": 3,
       "prompt": "An application stores replicated copies across geographic regions to improve resilience. Which concept best fits?",
+      "objective": "3.4",
       "options": [
         "Geo-redundant storage",
         "Single-zone dependency",
@@ -1893,6 +2022,7 @@
       "lesson": 7,
       "domain": 4,
       "prompt": "A security team needs a central database of hardware and software configuration items to improve asset tracking. What should it use?",
+      "objective": "4.2",
       "options": [
         "Configuration management database",
         "Password blacklist",
@@ -1908,6 +2038,7 @@
       "lesson": 7,
       "domain": 4,
       "prompt": "An administrator creates a virtual-machine checkpoint before making risky changes. Which protection technique is being used?",
+      "objective": "3.4",
       "options": [
         "Snapshot",
         "Secure erase",
@@ -1923,6 +2054,7 @@
       "lesson": 8,
       "domain": 2,
       "prompt": "A previously unknown vulnerability becomes publicly known before a vendor has a fix. Which term applies?",
+      "objective": "2.3",
       "options": [
         "Zero-day vulnerability",
         "Known patched vulnerability",
@@ -1938,6 +2070,7 @@
       "lesson": 8,
       "domain": 2,
       "prompt": "An internet-facing service is deployed with its default security settings unchanged. Which weakness is most directly implicated?",
+      "objective": "2.3",
       "options": [
         "Misconfiguration",
         "Data sovereignty",
@@ -1953,6 +2086,7 @@
       "lesson": 8,
       "domain": 2,
       "prompt": "A program checks a file's permissions, but the file changes before the program uses it. Which vulnerability class is implicated?",
+      "objective": "2.3",
       "options": [
         "Time-of-check to time-of-use race condition",
         "Certificate expiration",
@@ -1968,6 +2102,7 @@
       "lesson": 9,
       "domain": 4,
       "prompt": "A team wants a standard hardened configuration for its servers and switches. Which reference is relevant?",
+      "objective": "4.1",
       "options": [
         "CIS secure baseline guidance",
         "Email marketing template",
@@ -1983,6 +2118,7 @@
       "lesson": 9,
       "domain": 4,
       "prompt": "A wireless upgrade replaces older personal-mode authentication with SAE. Which wireless standard is associated with SAE?",
+      "objective": "4.1",
       "options": [
         "WPA3",
         "WEP",
@@ -1998,6 +2134,7 @@
       "lesson": 10,
       "domain": 4,
       "prompt": "An organization needs endpoint telemetry and response capabilities for investigating threats. Which control best matches?",
+      "objective": "4.5",
       "options": [
         "Endpoint detection and response",
         "Data sovereignty policy",
@@ -2013,6 +2150,7 @@
       "lesson": 10,
       "domain": 4,
       "prompt": "An industrial controller should send telemetry outward without accepting inbound traffic. Which specialized control fits?",
+      "objective": "3.2",
       "options": [
         "Unidirectional gateway",
         "Bidirectional VPN",
@@ -2028,6 +2166,7 @@
       "lesson": 11,
       "domain": 4,
       "prompt": "A security administrator disables SSL and TLS 1.0/1.1 on a public service. What minimum TLS version does the course recommend?",
+      "objective": "4.1",
       "options": [
         "TLS 1.2",
         "TLS 1.0",
@@ -2043,6 +2182,7 @@
       "lesson": 11,
       "domain": 4,
       "prompt": "A recipient verifies an email's cryptographic signature using a DNS-published record from the sender's domain. Which email control is being used?",
+      "objective": "4.5",
       "options": [
         "DKIM",
         "SPF",
@@ -2058,6 +2198,7 @@
       "lesson": 4,
       "domain": 2,
       "prompt": "A remote employee authenticates using a password and a fingerprint scan. A reviewer asks whether the design satisfies MFA. Which assessment is best?",
+      "objective": "4.6",
       "options": [
         "It combines knowledge and biometric factors",
         "It repeats two knowledge factors",
@@ -2073,6 +2214,7 @@
       "lesson": 5,
       "domain": 3,
       "prompt": "A network has strong perimeter filtering but unrestricted east-west access between workstations and database servers. After one workstation is compromised, the attacker reaches the database. Which change best limits similar lateral movement?",
+      "objective": "2.5",
       "options": [
         "Segment internal systems into restricted security zones",
         "Increase the perimeter firewall logging interval",
@@ -2088,6 +2230,7 @@
       "lesson": 6,
       "domain": 3,
       "prompt": "A company migrates an application to cloud infrastructure. The provider secures physical servers, but users still have overly broad permissions to customer records. Who should correct those permissions?",
+      "objective": "3.1",
       "options": [
         "The cloud customer managing identity and access controls",
         "The provider's physical facilities team",
@@ -2103,6 +2246,7 @@
       "lesson": 7,
       "domain": 4,
       "prompt": "A recovery exercise finds that nightly backups exist but the restore process has never been tested. What is the most defensible next step?",
+      "objective": "3.4",
       "options": [
         "Perform a controlled restoration test against recovery requirements",
         "Assume backups are sufficient because files exist",
@@ -2118,6 +2262,7 @@
       "lesson": 8,
       "domain": 2,
       "prompt": "A privileged application validates a temporary file, then opens it later. An attacker swaps the file between those operations. What underlying weakness should developers address?",
+      "objective": "2.3",
       "options": [
         "A time-of-check to time-of-use race condition",
         "An expired certificate authority trust anchor",
@@ -2133,6 +2278,7 @@
       "lesson": 9,
       "domain": 4,
       "prompt": "An organization defines a hardened server baseline but finds settings drifting across hundreds of hosts. Which approach best improves consistent enforcement?",
+      "objective": "4.1",
       "options": [
         "Use configuration management to deploy and measure baseline compliance",
         "Ask each administrator to memorize every baseline setting",
@@ -2148,6 +2294,7 @@
       "lesson": 10,
       "domain": 4,
       "prompt": "A workstation is compromised after a user launches an unapproved executable. The team wants to limit which applications can run while retaining approved business software. Which control is most appropriate?",
+      "objective": "4.5",
       "options": [
         "Application allowlisting",
         "Unrestricted local administrator access",
@@ -2163,6 +2310,7 @@
       "lesson": 11,
       "domain": 4,
       "prompt": "A company publishes SPF records but forged messages that pass through forwarding still create inconsistent authentication results. Which additional policy can define how receivers handle SPF and DKIM outcomes?",
+      "objective": "4.5",
       "options": [
         "DMARC",
         "RADIUS",
@@ -2178,6 +2326,7 @@
       "lesson": 12,
       "domain": 4,
       "prompt": "A responder arrives at a powered-on compromised server. Disk imaging will take hours, and a reboot is scheduled. Which evidence should be prioritized before the reboot?",
+      "objective": "4.8",
       "options": [
         "Volatile memory and running-state evidence",
         "Archived configuration manuals",
@@ -2193,6 +2342,7 @@
       "lesson": 15,
       "domain": 5,
       "prompt": "A risk owner compares exposure before safeguards with exposure after a mitigation project. What pair of terms correctly labels these values?",
+      "objective": "5.2",
       "options": [
         "Inherent risk before, residual risk after",
         "Residual risk before, inherent risk after",

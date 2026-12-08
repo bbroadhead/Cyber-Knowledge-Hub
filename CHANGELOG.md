@@ -46,3 +46,8 @@ Historical entries summarize commit messages; they do not establish current depl
 - Fixed smoke-test selection of the application script and made browser testing accept a valid textbook lesson fallback.
 - Restored the textbook's 60 verified heading links and kept them from being erased by slide regeneration.
 - Published the owner-authorized Messer bank and made the Messer tab load all 255 questions automatically.
+
+## 2026-12-08 — Objective review, PBQ practice and progress backup
+- Added Study Next with objective coverage, readings for all 28 objectives and follow-up drills.
+- Added five self-paced PBQ scenarios, with per-part feedback. Mock exam scenarios are unchanged.
+- Added downloadable, mergeable Security+ progress backups, including separate Messer history.

@@ -47,7 +47,7 @@ const localStorage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v
 const deferred=[];
 const fetch=(url)=>new Promise(resolve=>deferred.push({url,resolve}));
 const intervals=[];
-function createApp(){const ctx=vm.createContext({document,localStorage,fetch,setInterval:fn=>intervals.push(fn),alert:msg=>{throw Error(msg)},Date,Math,JSON,Blob,URL,console});vm.runInContext(script[1],ctx);return vm.runInContext('({startQuiz,startMockExam,answer,nextQuestion,render,finishQuiz,quiz,startTargetedPractice,setPbqAnswer,questionAnswered,reviewQuiz,returnToQuiz,normalizedQuestions,validMesserBank,getMesserBank:()=>messerBank,getState:()=>({session,state,tab})})',ctx)}
+function createApp(){const ctx=vm.createContext({document,localStorage,fetch,setInterval:fn=>intervals.push(fn),alert:msg=>{throw Error(msg)},Date,Math,JSON,Blob,URL,console});for(const file of ['objective-review.js','pbq-practice.js','progress-backup.js'])vm.runInContext(fs.readFileSync('scripts/'+file,'utf8'),ctx);vm.runInContext(script[1],ctx);return vm.runInContext('({startQuiz,startMockExam,answer,nextQuestion,render,finishQuiz,quiz,startTargetedPractice,setPbqAnswer,questionAnswered,reviewQuiz,returnToQuiz,normalizedQuestions,objectiveQuestionPool,objectiveStats,objectiveDrillQuestions,objectiveReviewRows,objectiveReading,startObjectiveDrill,questionKey,validMesserBank,getMesserBank:()=>messerBank,getState:()=>({session,state,tab})})',ctx)}
 async function flush(){for(let pass=0;pass<8;pass++){while(deferred.length){const {url,resolve}=deferred.shift();resolve({ok:true,json:async()=>url.includes('source-questions')?source:url.includes('messer-questions')?messer:lessonsIndex})}await Promise.resolve();await Promise.resolve();await Promise.resolve()}}
 (async()=>{
  let app=createApp();await flush();
@@ -55,6 +55,20 @@ async function flush(){for(let pass=0;pass<8;pass++){while(deferred.length){cons
  assert.equal(app.getMesserBank().length,255,'Published bank autoloads in a fresh browser');
  assert.equal(app.normalizedQuestions().length,20+source.questions.length,'20 starter plus source questions');
  assert(node('view').innerHTML.includes('Study progress'),'Dashboard renders');
+ const objectivePool=app.objectiveQuestionPool();
+ const rows=app.objectiveReviewRows();
+ assert.equal(rows.length,28);
+ assert(rows.every(r=>r.status==='untested'&&r.available>=2),'Every untested objective has more than one question');
+ assert(rows.every(r=>app.objectiveReading(r.id).includes('#page=')),'Every objective has a related textbook reference');
+ const sample=objectivePool.find(q=>q.objective==='1.2');
+ const historical={question:sample.text,lesson:sample.lesson,slide:sample.slide,correct:false,selected:'Wrong'};
+ const good={...historical,correct:true};
+ const scored=app.objectiveStats(objectivePool,[{answers:[good,historical,{...good,selected:'Not answered'}]}]);
+ assert.equal(scored.stats.get('1.2').total,1,'Repeated questions and blanks do not inflate coverage');
+ assert.equal(scored.stats.get('1.2').correct,0,'Only the latest scored answer counts');
+ const followup=app.objectiveDrillQuestions(objectivePool,[{answers:[historical]}],['1.2']);
+ assert(followup.length>0&&followup.every(q=>q.objective==='1.2'&&app.questionKey(q)!==app.questionKey(sample)),'Follow-up excludes the most recent quiz question');
+
  app.startQuiz();
  assert.equal(app.getState().session.questions.length,10);
  app.answer(0);
@@ -83,6 +97,9 @@ async function flush(){for(let pass=0;pass<8;pass++){while(deferred.length){cons
  const counts=[1,2,3,4,5].map(d=>expired.getState().session.questions.filter(q=>Number(q.domain)===d).length);
  assert.equal(counts.reduce((a,b)=>a+b,0),90,'Exam domains sum to 90');
  assert(counts.every(n=>n>0),'Every domain represented');
+ const mockResumed=createApp();await flush();
+ assert.equal(mockResumed.getState().session?.questions.length,90,'Mixed mock exam reload preserves the active session');
+
  assert(expired.getState().session.deadline>Date.now(),'Mock exam is timed');
  const evidenceKinds=expired.getState().session.questions.filter(q=>q.type==='pbq').map(q=>q.kind);
  assert(evidenceKinds.includes('firewall')&&evidenceKinds.includes('logs'),'PBQ evidence types preserved in exam session');
