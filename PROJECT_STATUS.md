@@ -39,3 +39,10 @@ Read AGENTS.md and PROJECT_CONTEXT.md, compare latest commits against this check
 - Added Professor Messer SY0-701 Practice Exams (2024) PDF to Security+ course materials and practice quiz screen. Original PDF opens separately; questions and answer keys have not been extracted or imported into interactive quizzes. Live verification pending.
 
 - Messer-only quiz section supports independent JSON bank, single/multiple answers, source answer page links, exam selection and original/random ordering. PDF binary accessible through GitHub as base64 but not transferred to local PDF extraction runtime; actual bank not populated or verified. Browser tests pending.
+
+## 2026-12-08 — Security+ exam-prep handoff
+- Preserved Security+ as the landing tab and Knowledge Base as third, visible, locked and disabled; left CNAB and Drive unchanged.
+- Finished the separate Messer quiz flow: browser-local JSON import, independent saved session/history, missed-question retry, and original PDF feedback links. The owner-only import has 255 numbered multiple-choice items (85 per exam) checked against the PDF's keys and detailed answer pages. The 15 performance-based questions remain in the original PDF. No question-bank extract is deployed.
+- Added a Security+ dashboard drill and restored 60 textbook heading links, checked against the printed table of contents. The slide extraction script now shares the textbook heading fallback so it will not silently clear the index.
+- Verification: static tests and source reference audit passed (161 linked slide questions, no broken slide references). This checks references, not the validity of every existing answer. Real-import mobile Chromium test passed for loading all three exams, scoring, resume and retry. Native iPhone Safari and authenticated Drive were not tested.
+- After the exam, the next useful improvement is to audit objective-to-topic coverage and extend the original practice bank. Do not change the Knowledge Base lock or merge Messer scores into the general history without user direction.

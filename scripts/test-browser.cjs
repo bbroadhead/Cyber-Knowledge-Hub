@@ -2,14 +2,18 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 (async()=>{
- const browser=await chromium.launch({headless:true});
+ const browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{})});
  try{
   for(const viewport of [{width:1280,height:800},{width:390,height:844}]){
    const page=await browser.newPage({viewport});
    const errors=[];
    page.on('pageerror',e=>errors.push(e.message));
-   await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
+   await page.route('https://accounts.google.com/**',route=>route.fulfill({status:200,contentType:'text/javascript',body:''}));
+   await page.goto(process.env.HUB_URL||'http://127.0.0.1:8765/',{waitUntil:'networkidle'});
    await page.getByText('Study progress').waitFor();
+   assert.deepEqual(await page.locator('[data-hub]').allTextContents(),['Security+','CNAB Exam Prep','Knowledge Base ']);
+   assert(await page.locator('[data-hub=kb]').isDisabled());
+   assert.equal(await page.locator('[data-hub=kb] svg').count(),1);
    await page.getByRole('button',{name:'Practice Quiz',exact:true}).click();
    await page.getByText(/Question bank: \d+ questions/).waitFor();
    await page.locator('#count').fill('2');
@@ -43,13 +47,39 @@ const assert=require('node:assert/strict');
    await page.getByRole('button',{name:'Submit quiz'}).click();
    await page.getByRole('heading',{name:'Quiz complete'}).waitFor();
    // Every slide-sourced question should provide an indexed textbook topic link.
-   const textbookLink=page.getByRole('link',{name:/Read Topic \d+[A-Z]: .*PDF p\. \d+/}).first();
+   await page.locator("details.topic > summary").first().click();
+   const textbookLink=page.getByRole('link',{name:/Read (?:Topic \d+[A-Z]|Lesson \d+): .*PDF p\. \d+/}).first();
    await textbookLink.waitFor();
    assert.match(await textbookLink.getAttribute('href'),/CompTIA.*Student\.pdf#page=\d+$/,'Textbook topic links point to PDF pages');
    // History should retain both completed sessions.
    await page.getByRole('button',{name:'History & Export'}).click();
    await page.getByRole('heading',{name:'Quiz history & export'}).waitFor();
    assert.equal(await page.locator('.sub').count()>=2,true,'Quiz history contains both sessions');
+   // Verify local-only Messer import, grading, reload and independent history.
+   await page.getByRole('button',{name:'Messer Practice Quiz',exact:true}).click();
+   const fixture={source:"materials/Messer_J._Professor_Messer's_SY0-701_CompTIA_Security_+_Practice_Exams_2024.pdf",questions:[
+    {exam:'A',number:6,prompt:'Which control is preventive?',options:['A door lock','An audit log'],answers:[0],explanation:'A door lock prevents entry.',answerPage:52},
+    {exam:'B',number:6,prompt:'Choose two recovery measures.',options:['Restores','Backups','Password rotation'],answers:[0,1],explanation:'Restores and backups support recovery.',answerPage:177}
+   ]};
+   await page.locator('input[type=file]').setInputFiles({name:'fixture.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(fixture))});
+   await page.getByText('Imported 2 questions. Saved on this device.').waitFor();
+   await page.locator('#messer-exam').selectOption('B');
+   await page.getByRole('button',{name:'Start Messer quiz'}).click();
+   await page.getByLabel('Restores',{exact:true}).check();
+   assert(await page.getByRole('button',{name:'Check answer'}).isDisabled());
+   await page.getByLabel('Password rotation',{exact:true}).check();
+   await page.reload({waitUntil:'domcontentloaded'});
+   await page.getByRole('button',{name:'Messer Practice Quiz',exact:true}).click();
+   assert(await page.getByLabel('Password rotation',{exact:true}).isChecked());
+   await page.getByRole('button',{name:'Check answer'}).click();
+   await page.getByText('Incorrect',{exact:true}).waitFor();
+   await page.getByRole('button',{name:'See results'}).click();
+   await page.getByRole('heading',{name:'0 / 1 correct'}).waitFor();
+   await page.getByRole('button',{name:'New Messer quiz'}).click();
+   await page.getByRole('heading',{name:'Messer history'}).waitFor();
+   await page.getByRole('button',{name:'Retry missed (1)'}).click();
+   await page.getByText('Choose two recovery measures.').waitFor();
+   assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2)));
    // Mock exam should include every loaded question and have an active timer.
    await page.getByRole('button',{name:'Practice Quiz',exact:true}).click();
    await page.getByRole('button',{name:/Start 90-question exam simulation/}).click();

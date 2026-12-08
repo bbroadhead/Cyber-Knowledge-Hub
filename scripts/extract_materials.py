@@ -6,6 +6,7 @@ import json,re
 from pathlib import Path
 from pptx import Presentation
 import fitz
+from index_textbook import extract_chapters
 
 root=Path(__file__).resolve().parents[1]
 out=[]
@@ -29,20 +30,19 @@ for path in sorted((root/'materials').glob('sy0-701_Lesson *.pptx')):
                 'path':'materials/'+path.name,
                 'slideCount':len(prs.slides),
                 'slides':slides})
-# Index the textbook's table of contents without republishing its pages.
+# Use the same heading fallback as the textbook workflow; this PDF has no bookmarks.
 pdf=root/'materials'/'CompTIA Security+ SY0-701 Student.pdf'
 chapters=[]
+method='unavailable'
+page_count=0
 if pdf.exists():
-    doc=fitz.open(pdf)
-    for level,title,page in doc.get_toc():
-        title=' '.join(title.split())
-        if title and level<=2:
-            chapters.append({'level':level,'title':title[:180],'page':page})
-    doc.close()
+    with fitz.open(pdf) as doc:
+        chapters,method=extract_chapters(doc)
+        page_count=len(doc)
 target=root/'data'/'lessons.json'
 target.parent.mkdir(exist_ok=True)
 target.write_text(json.dumps({'lessons':out,'textbook':{'title':'CompTIA Security+ SY0-701 Student',
     'path':'materials/CompTIA Security+ SY0-701 Student.pdf',
-    'note':'Consult the original textbook for complete explanations; its text is not republished.', 'chapters':chapters}},
+    'note':'Consult the original textbook for complete explanations; its text is not republished.', 'chapters':chapters,'indexMethod':method,'pageCount':page_count}},
     ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print('Indexed',len(out),'lessons and',sum(len(x['slides']) for x in out),'slides')

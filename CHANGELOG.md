@@ -39,3 +39,9 @@ Historical entries summarize commit messages; they do not establish current depl
 - Added Professor Messer SY0-701 Practice Exams (2024) PDF to Security+ course materials and practice quiz screen. Original PDF opens separately; questions and answer keys have not been extracted or imported into interactive quizzes. Live verification pending.
 
 - Messer-only quiz section supports independent JSON bank, single/multiple answers, source answer page links, exam selection and original/random ordering. PDF binary accessible through GitHub as base64 but not transferred to local PDF extraction runtime; actual bank not populated or verified. Browser tests pending.
+
+## 2026-12-08 — Security+ exam prep
+- Added dashboard shortcuts for a 10-question drill, missed questions, study resources and Messer practice.
+- Finished local-only Messer bank import, separate resume and result history, missed-question retries, and mobile answer feedback with links back to the source PDF.
+- Fixed smoke-test selection of the application script and made browser testing accept a valid textbook lesson fallback.
+- Restored the textbook's 60 verified heading links and kept them from being erased by slide regeneration.

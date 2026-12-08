@@ -33,4 +33,8 @@ Security+ Resources includes the Professor Messer SY0-701 course notes PDF and o
 
 The Security+ Study objective checklist includes 28 summarized objective headings and candidate source searches; verify matches before treating them as authoritative mappings.
 
-- Added Professor Messer SY0-701 Practice Exams (2024) PDF to Security+ course materials and practice quiz screen. Original PDF opens separately; questions and answer keys have not been extracted or imported into interactive quizzes. Live verification pending.
+### Security+ exam practice
+
+Start a short drill from the Security+ dashboard, or use Practice Quiz for pool selection, missed questions and the timed mock exam.
+
+In **Messer Practice Quiz**, choose your personal question-bank JSON. The bank schema is `{source, questions}`; each question has `exam` (A, B or C), `number`, `prompt`, `options`, `answers` (zero-based indexes), `explanation`, and `answerPage` (one-based PDF page); `questionPage` is optional. The `source` must match the practice PDF path in the app. The imported bank, active session and history stay on the browser. The app does not merge those questions into the regular quiz. Use the original PDF for performance-based questions.
