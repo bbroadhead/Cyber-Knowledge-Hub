@@ -57,3 +57,7 @@ Read AGENTS.md and PROJECT_CONTEXT.md, compare latest commits against this check
 - Added a separate PBQ laboratory using the three existing mock scenarios and two original interactive ones. Active mocks with PBQs now validate correctly when resuming after a reload.
 - Added portable Security+ quiz history and marks, including separate Messer results. Restore previews the file and merges local data without including imported questions, active quizzes, CNAB, or OAuth data.
 - Verification: static tests cover objective categorization, prior-question exclusion, scenario scoring, backup deduplication and validation, and mock resumption. Mobile Chromium verified export/restore between separate profiles. No native Safari or Drive authorization test.
+
+## 2026-12-09 — Acronym reference checkpoint
+- Committed glossary (647f8088) and navigation (4a0f0e0f). 212 original entries; source completeness not verified. Browser and deployment tests not run.
+- Next: extract and compare all textbook, slide, Messer notes and practice exam acronyms, resolve missing entries and validate mobile/desktop rendering.
