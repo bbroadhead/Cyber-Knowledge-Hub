@@ -29,3 +29,5 @@ Repository is public. Do not publish restricted course content, private folder l
 - Security+ Acronyms is a static original glossary in scripts/acronyms.js; search covers all four fields and ambiguous terms have separate entries. No progress storage changes.
 
 - 2026-12-09: Added automatic Expand All / Collapse All controls for sibling native details groups in Security+ and hub content (34139d4). Controls follow manual disclosure changes and dynamic rendering; live browser testing pending.
+
+- 2026-12-09: Navigation/control visual refresh (fa38f70): four-column Security+ icon grid, segmented hub tabs, active indicators, hover/press transitions, bulk disclosure chevrons and reduced-motion support. Existing navigation and study logic retained; live browser testing pending.
