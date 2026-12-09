@@ -56,3 +56,5 @@ Historical entries summarize commit messages; they do not establish current depl
 - Added searchable Security+ Acronyms tab with 212 entries, expansions, definitions and context.
 
 - 2026-12-09: Expanded glossary to 320 entries after comparison with indexed lesson slides and published Messer question bank (3fbfade3). Full original PDF coverage and browser/deployment verification remain pending.
+
+- 2026-12-09: Added automatic Expand All / Collapse All controls for sibling native details groups in Security+ and hub content (34139d4). Controls follow manual disclosure changes and dynamic rendering; live browser testing pending.
