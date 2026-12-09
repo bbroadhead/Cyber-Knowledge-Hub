@@ -436,4 +436,50 @@ renderHub()});
 root.addEventListener('change',async e=>{if(e.target.id!=='hub-file'||!e.target.files[0])return;try{const v=JSON.parse(await e.target.files[0].text());const str=x=>typeof x==='string'&&x.trim().length>0;const a=v.articles??[],q=v.questions??[];if(!Array.isArray(a)||!Array.isArray(q)||!a.every(x=>x&&['id','title','category','body'].every(k=>str(x[k])))||!q.every(x=>x&&str(x.id)&&str(x.question)&&str(x.explanation)&&Array.isArray(x.options)&&x.options.length>=2&&x.options.every(str)&&Number.isInteger(x.correct)&&x.correct>=0&&x.correct<x.options.length))throw Error('Invalid content format');for(const [field,items] of [['articles',a],['questions',q]])data[field]=Array.from(new Map([...data[field],...items].map(x=>[x.id,x])).values());notice='Imported '+a.length+' topics and '+q.length+' questions.';save()}catch(err){notice='Import failed: '+err.message}renderHub()});
 renderHub();
 })();
-</script></body></html>
+</script><script>
+/* Add scoped bulk disclosure controls to dynamically rendered groups. */
+(function(){
+ const roots=['view','hub-extra'];
+ const selector='details';
+ function refresh(){
+  for(const id of roots){
+   const root=document.getElementById(id);if(!root)continue;
+   const groups=new Map();
+   for(const detail of root.querySelectorAll(selector)){
+    const parent=detail.parentElement;
+    if(!groups.has(parent))groups.set(parent,[]);
+    groups.get(parent).push(detail);
+   }
+   for(const parent of root.querySelectorAll('[data-bulk-disclosure]')){
+    if((groups.get(parent.parentElement)||[]).length<2)parent.remove();
+   }
+   for(const [parent,items] of groups){
+    if(items.length<2)continue;
+    let button=Array.from(parent.children).find(x=>x.hasAttribute('data-bulk-disclosure'));
+    if(!button){
+     button=document.createElement('button');button.type='button';button.className='btn small';button.setAttribute('data-bulk-disclosure','');button.style.margin='8px 0';
+     button.addEventListener('click',()=>{
+      const current=Array.from(parent.children).filter(x=>x.matches(selector));
+      const open=!current.every(x=>x.open);
+      current.forEach(x=>{x.open=open;});
+      update(button,current);
+     });
+     parent.insertBefore(button,items[0]);
+    }
+    update(button,items);
+   }
+  }
+ }
+ function update(button,items){
+  const label=items.every(x=>x.open)?'Collapse All':'Expand All';
+  if(button.textContent!==label)button.textContent=label;
+ }
+ function start(){
+  const observer=new MutationObserver(refresh);
+  for(const id of roots){const root=document.getElementById(id);if(root){observer.observe(root,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});}}
+  refresh();
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+})();
+</script>
+</body></html>
