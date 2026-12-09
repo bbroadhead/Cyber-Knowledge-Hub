@@ -58,3 +58,5 @@ Historical entries summarize commit messages; they do not establish current depl
 - 2026-12-09: Expanded glossary to 320 entries after comparison with indexed lesson slides and published Messer question bank (3fbfade3). Full original PDF coverage and browser/deployment verification remain pending.
 
 - 2026-12-09: Added automatic Expand All / Collapse All controls for sibling native details groups in Security+ and hub content (34139d4). Controls follow manual disclosure changes and dynamic rendering; live browser testing pending.
+
+- 2026-12-09: Navigation/control visual refresh (fa38f70): four-column Security+ icon grid, segmented hub tabs, active indicators, hover/press transitions, bulk disclosure chevrons and reduced-motion support. Existing navigation and study logic retained; live browser testing pending.
