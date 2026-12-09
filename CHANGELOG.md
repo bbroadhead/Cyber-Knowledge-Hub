@@ -54,3 +54,5 @@ Historical entries summarize commit messages; they do not establish current depl
 
 ## 2026-12-09 — Acronym reference
 - Added searchable Security+ Acronyms tab with 212 entries, expansions, definitions and context.
+
+- 2026-12-09: Expanded glossary to 320 entries after comparison with indexed lesson slides and published Messer question bank (3fbfade3). Full original PDF coverage and browser/deployment verification remain pending.
