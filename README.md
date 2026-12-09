@@ -44,3 +44,5 @@ Start a short drill from the Security+ dashboard, or use Practice Quiz for pool 
 - **History & Export → Progress backup** downloads a JSON file. On another device, select the file, preview the counts, and tap **Merge backup**. This combines saved regular and Messer results and study marks without duplicating or overwriting existing sessions. Active quizzes, private question imports, CNAB, and Drive data are not included.
 
 - **Acronyms** provides a searchable reference of 212 original definitions and exam contexts. Source coverage is not yet exhaustive.
+
+- 2026-12-09: Expanded glossary to 320 entries after comparison with indexed lesson slides and published Messer question bank (3fbfade3). Full original PDF coverage and browser/deployment verification remain pending.
