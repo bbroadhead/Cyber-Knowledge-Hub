@@ -42,3 +42,5 @@ Start a short drill from the Security+ dashboard, or use Practice Quiz for pool 
 - **Study Next** groups the 28 objectives by recent performance, links related textbook sections, and starts a short follow-up that avoids questions from the most recent regular quiz. The screen uses only regular Security+ results; it does not combine Messer scores or predict the certification result.
 - **PBQ Practice** has five standalone scenarios, including incident-response ordering and access-control matching. It does not affect the timed mock or your quiz history.
 - **History & Export → Progress backup** downloads a JSON file. On another device, select the file, preview the counts, and tap **Merge backup**. This combines saved regular and Messer results and study marks without duplicating or overwriting existing sessions. Active quizzes, private question imports, CNAB, and Drive data are not included.
+
+- **Acronyms** provides a searchable reference of 212 original definitions and exam contexts. Source coverage is not yet exhaustive.
