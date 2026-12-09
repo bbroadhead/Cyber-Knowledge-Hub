@@ -51,3 +51,6 @@ Historical entries summarize commit messages; they do not establish current depl
 - Added Study Next with objective coverage, readings for all 28 objectives and follow-up drills.
 - Added five self-paced PBQ scenarios, with per-part feedback. Mock exam scenarios are unchanged.
 - Added downloadable, mergeable Security+ progress backups, including separate Messer history.
+
+## 2026-12-09 — Acronym reference
+- Added searchable Security+ Acronyms tab with 212 entries, expansions, definitions and context.
