@@ -19,6 +19,12 @@ const securityAcronyms=[
     "Context-aware authorization."
   ],
   [
+    "ACK",
+    "Acknowledgment",
+    "TCP flag acknowledging received data.",
+    "TCP handshake and packet analysis."
+  ],
+  [
     "ACL",
     "Access Control List",
     "Rules permitting or denying access.",
@@ -37,16 +43,52 @@ const securityAcronyms=[
     "Encrypt disks and bulk data."
   ],
   [
+    "AES128",
+    "Advanced Encryption Standard 128-bit",
+    "AES using a 128-bit key.",
+    "Symmetric encryption."
+  ],
+  [
+    "AES256",
+    "Advanced Encryption Standard 256-bit",
+    "AES using a 256-bit key.",
+    "Symmetric encryption."
+  ],
+  [
+    "AH",
+    "Authentication Header",
+    "IPsec protocol providing integrity and authentication without encryption.",
+    "Contrast with ESP."
+  ],
+  [
+    "AI",
+    "Artificial Intelligence",
+    "Computational systems performing tasks associated with intelligence.",
+    "Security analytics and adversarial manipulation."
+  ],
+  [
     "ALE",
     "Annualized Loss Expectancy",
     "Expected annual monetary loss.",
     "SLE multiplied by ARO."
   ],
   [
+    "AP",
+    "Access Point",
+    "Connects wireless clients to a network.",
+    "Rogue AP and evil twin."
+  ],
+  [
     "API",
     "Application Programming Interface",
     "Defined interface for software interaction.",
     "Authentication and input validation."
+  ],
+  [
+    "APK",
+    "Android Package Kit",
+    "Android application package format.",
+    "Sideloading risks."
   ],
   [
     "APT",
@@ -73,6 +115,12 @@ const securityAcronyms=[
     "Exploit mitigation."
   ],
   [
+    "ATT&CK",
+    "Adversarial Tactics, Techniques and Common Knowledge",
+    "MITRE knowledge base of adversary behavior.",
+    "Map detections to techniques."
+  ],
+  [
     "AUP",
     "Acceptable Use Policy",
     "Rules for appropriate use of resources.",
@@ -89,6 +137,12 @@ const securityAcronyms=[
     "Business Continuity Plan",
     "Plan to sustain critical operations during disruption.",
     "Broader than disaster recovery."
+  ],
+  [
+    "BEC",
+    "Business Email Compromise",
+    "Fraud using impersonated or compromised business email.",
+    "Verify payment changes independently."
   ],
   [
     "BGP",
@@ -145,16 +199,34 @@ const securityAcronyms=[
     "Requires appropriate IV and integrity protection."
   ],
   [
+    "CCPA",
+    "California Consumer Privacy Act",
+    "California consumer privacy law.",
+    "Data access and deletion rights."
+  ],
+  [
     "CCTV",
     "Closed-Circuit Television",
     "Video surveillance system.",
     "Detective physical control."
   ],
   [
+    "CEO",
+    "Chief Executive Officer",
+    "Senior executive responsible for organization leadership.",
+    "Whaling target."
+  ],
+  [
     "CER",
     "Crossover Error Rate",
     "Point where biometric false acceptance and rejection rates coincide.",
     "Compare biometric systems."
+  ],
+  [
+    "CERT",
+    "Computer Emergency Response Team",
+    "Team coordinating computer security incident response.",
+    "Incident handling."
   ],
   [
     "CI/CD",
@@ -169,10 +241,52 @@ const securityAcronyms=[
     "Disclosure, modification and disruption respectively."
   ],
   [
+    "CIO",
+    "Chief Information Officer",
+    "Executive overseeing information technology.",
+    "Governance."
+  ],
+  [
+    "CIPA",
+    "Children's Internet Protection Act",
+    "US law imposing internet safety requirements on certain schools and libraries.",
+    "Content filtering."
+  ],
+  [
+    "CIRT",
+    "Computer Incident Response Team",
+    "Team handling computer security incidents.",
+    "Containment and recovery."
+  ],
+  [
     "CIS",
     "Center for Internet Security",
     "Publishes security benchmarks and controls.",
     "System hardening."
+  ],
+  [
+    "CMDB",
+    "Configuration Management Database",
+    "Repository of configuration items and relationships.",
+    "Asset and change management."
+  ],
+  [
+    "CN",
+    "Common Name",
+    "Name attribute in a certificate or directory distinguished name.",
+    "Modern TLS hostname checks use subject alternative names."
+  ],
+  [
+    "COBO",
+    "Corporate-Owned, Business-Only",
+    "Employer-owned devices restricted to work use.",
+    "Mobile deployment."
+  ],
+  [
+    "COOP",
+    "Continuity of Operations Plan",
+    "Plan to sustain essential functions during disruption.",
+    "Continuity planning."
   ],
   [
     "COPE",
@@ -181,10 +295,40 @@ const securityAcronyms=[
     "Mobile deployment model."
   ],
   [
+    "COPPA",
+    "Children's Online Privacy Protection Act",
+    "US law regulating certain online collection of children's personal information.",
+    "Privacy compliance."
+  ],
+  [
+    "CPU",
+    "Central Processing Unit",
+    "Processor executing instructions.",
+    "Hardware vulnerabilities."
+  ],
+  [
     "CRL",
     "Certificate Revocation List",
     "Published list of revoked certificates.",
     "Check certificate validity."
+  ],
+  [
+    "CSA",
+    "Cloud Security Alliance",
+    "Organization publishing cloud security guidance.",
+    "Cloud governance."
+  ],
+  [
+    "CSIRT",
+    "Computer Security Incident Response Team",
+    "Team coordinating security incident handling.",
+    "Incident response."
+  ],
+  [
+    "CSO",
+    "Chief Security Officer",
+    "Executive overseeing security.",
+    "Governance responsibility."
   ],
   [
     "CSR",
@@ -227,6 +371,18 @@ const securityAcronyms=[
     "Dynamic Application Security Testing",
     "Tests a running application.",
     "Identify runtime vulnerabilities."
+  ],
+  [
+    "DBMS",
+    "Database Management System",
+    "Software managing databases.",
+    "SQL injection and access controls."
+  ],
+  [
+    "DC",
+    "Domain Controller",
+    "Server providing domain authentication and directory services.",
+    "Active Directory security."
   ],
   [
     "DDoS",
@@ -313,10 +469,28 @@ const securityAcronyms=[
     "Availability loss."
   ],
   [
+    "DPP",
+    "Device Provisioning Protocol",
+    "Wi-Fi onboarding protocol using public-key mechanisms.",
+    "Wi-Fi Easy Connect."
+  ],
+  [
     "DRP",
     "Disaster Recovery Plan",
     "Procedures to restore systems after disruption.",
     "Restore infrastructure and data."
+  ],
+  [
+    "DSS",
+    "Digital Signature Standard",
+    "US standard specifying digital signature algorithms.",
+    "Authenticity and integrity."
+  ],
+  [
+    "DSS",
+    "Data Security Standard",
+    "Security requirements in PCI DSS context.",
+    "Payment card protection."
   ],
   [
     "EAP",
@@ -349,6 +523,36 @@ const securityAcronyms=[
     "Quantitative risk calculation."
   ],
   [
+    "EOL",
+    "End of Life",
+    "Stage when a product is retired or unsupported.",
+    "Legacy vulnerability risk."
+  ],
+  [
+    "ESI",
+    "Electronically Stored Information",
+    "Digital information relevant to legal or investigative processes.",
+    "E-discovery."
+  ],
+  [
+    "ESP",
+    "Encapsulating Security Payload",
+    "IPsec protocol providing confidentiality and optional integrity/authentication.",
+    "VPN traffic protection."
+  ],
+  [
+    "ETSI",
+    "European Telecommunications Standards Institute",
+    "Standards organization for telecommunications and related technology.",
+    "IoT security standards."
+  ],
+  [
+    "EXIF",
+    "Exchangeable Image File Format",
+    "Image metadata format.",
+    "Photos may disclose location."
+  ],
+  [
     "FAR",
     "False Acceptance Rate",
     "Rate at which unauthorized biometric attempts are accepted.",
@@ -361,10 +565,22 @@ const securityAcronyms=[
     "Protect data on lost devices."
   ],
   [
+    "FERPA",
+    "Family Educational Rights and Privacy Act",
+    "US law protecting education records.",
+    "Student privacy."
+  ],
+  [
     "FIDO",
     "Fast Identity Online",
     "Standards for strong public-key authentication.",
     "Passkeys and security keys."
+  ],
+  [
+    "FIPS",
+    "Federal Information Processing Standards",
+    "US federal information processing standards.",
+    "FIPS 140 cryptographic module validation."
   ],
   [
     "FQDN",
@@ -385,6 +601,12 @@ const securityAcronyms=[
     "Prefer SFTP or FTPS."
   ],
   [
+    "FTPS",
+    "File Transfer Protocol Secure",
+    "FTP protected with TLS.",
+    "Different from SFTP."
+  ],
+  [
     "GCM",
     "Galois/Counter Mode",
     "Authenticated encryption mode.",
@@ -397,6 +619,12 @@ const securityAcronyms=[
     "Privacy rights and breach obligations."
   ],
   [
+    "GPG",
+    "GNU Privacy Guard",
+    "Open-source OpenPGP implementation.",
+    "File encryption and signatures."
+  ],
+  [
     "GPO",
     "Group Policy Object",
     "Windows centralized configuration policy.",
@@ -407,6 +635,24 @@ const securityAcronyms=[
     "Global Positioning System",
     "Satellite positioning system.",
     "Geofencing and device location."
+  ],
+  [
+    "GRC",
+    "Governance, Risk and Compliance",
+    "Coordinated management of oversight, risk and obligations.",
+    "Security program management."
+  ],
+  [
+    "GUI",
+    "Graphical User Interface",
+    "Visual interface for interacting with software.",
+    "Administrative tools."
+  ],
+  [
+    "HA",
+    "High Availability",
+    "Design minimizing service downtime.",
+    "Redundancy and failover."
   ],
   [
     "HIDS",
@@ -445,6 +691,12 @@ const securityAcronyms=[
     "CA key protection."
   ],
   [
+    "HTML5",
+    "Hypertext Markup Language 5",
+    "Web document markup standard.",
+    "Browser application security."
+  ],
+  [
     "HTTP",
     "Hypertext Transfer Protocol",
     "Web application communication protocol.",
@@ -455,6 +707,12 @@ const securityAcronyms=[
     "Hypertext Transfer Protocol Secure",
     "HTTP over TLS.",
     "Protect web traffic."
+  ],
+  [
+    "I2P",
+    "Invisible Internet Project",
+    "Privacy-oriented overlay network.",
+    "Anonymity technologies."
   ],
   [
     "IaaS",
@@ -493,6 +751,30 @@ const securityAcronyms=[
     "Usually does not block inline."
   ],
   [
+    "IEEE",
+    "Institute of Electrical and Electronics Engineers",
+    "Professional and standards organization.",
+    "802.1X and 802.11."
+  ],
+  [
+    "IKE",
+    "Internet Key Exchange",
+    "Negotiates IPsec security associations and keys.",
+    "VPN establishment."
+  ],
+  [
+    "IMAP",
+    "Internet Message Access Protocol",
+    "Accesses mail stored on a server.",
+    "Use TLS for protection."
+  ],
+  [
+    "IMAPS",
+    "Internet Message Access Protocol Secure",
+    "IMAP over TLS.",
+    "Secure mailbox access."
+  ],
+  [
     "IoC",
     "Indicator of Compromise",
     "Evidence suggesting compromise.",
@@ -509,6 +791,12 @@ const securityAcronyms=[
     "Internet Protocol",
     "Network-layer addressing and delivery.",
     "Packet routing."
+  ],
+  [
+    "IPFIX",
+    "Internet Protocol Flow Information Export",
+    "Standard for exporting network flow records.",
+    "Traffic analysis."
   ],
   [
     "IPS",
@@ -529,16 +817,52 @@ const securityAcronyms=[
     "Containment, eradication and recovery."
   ],
   [
+    "IRP",
+    "Incident Response Plan",
+    "Documented procedures for handling incidents.",
+    "Roles and escalation."
+  ],
+  [
     "ISA",
     "Interconnection Security Agreement",
     "Defines security requirements for interconnected systems.",
     "Third-party connectivity."
   ],
   [
+    "ISO",
+    "International Organization for Standardization",
+    "International standards organization; ISO is its universal short name.",
+    "ISO/IEC 27001."
+  ],
+  [
+    "ISP",
+    "Internet Service Provider",
+    "Organization providing internet connectivity.",
+    "External network dependency."
+  ],
+  [
+    "ISSO",
+    "Information Systems Security Officer",
+    "Role overseeing information system security.",
+    "Compliance and authorization."
+  ],
+  [
+    "IT",
+    "Information Technology",
+    "Computing and information systems.",
+    "Contrast with OT."
+  ],
+  [
     "IV",
     "Initialization Vector",
     "Input used to initialize a cryptographic mode.",
     "Uniqueness or unpredictability depends on mode."
+  ],
+  [
+    "JRE",
+    "Java Runtime Environment",
+    "Runtime for Java applications.",
+    "Patch vulnerable runtimes."
   ],
   [
     "JSON",
@@ -557,6 +881,12 @@ const securityAcronyms=[
     "Key Distribution Center",
     "Kerberos service issuing tickets.",
     "Centralized authentication."
+  ],
+  [
+    "KMIP",
+    "Key Management Interoperability Protocol",
+    "Standard for communicating with key management systems.",
+    "Centralized cryptographic key lifecycle."
   ],
   [
     "KPI",
@@ -625,10 +955,28 @@ const securityAcronyms=[
     "Password plus hardware token."
   ],
   [
+    "MIME",
+    "Multipurpose Internet Mail Extensions",
+    "Standard extending email content formats.",
+    "Attachments and S/MIME."
+  ],
+  [
     "MITM",
     "Man-in-the-Middle",
     "Interception or alteration between communicating parties.",
     "On-path attacks."
+  ],
+  [
+    "ML",
+    "Machine Learning",
+    "Algorithms learning patterns from data.",
+    "Anomaly detection."
+  ],
+  [
+    "MOA",
+    "Memorandum of Agreement",
+    "Document recording agreed responsibilities.",
+    "Third-party agreements."
   ],
   [
     "MOU",
@@ -643,6 +991,12 @@ const securityAcronyms=[
     "Vendor governance."
   ],
   [
+    "MSP",
+    "Managed Service Provider",
+    "External provider managing IT services.",
+    "Third-party risk."
+  ],
+  [
     "MSSP",
     "Managed Security Service Provider",
     "External provider operating security services.",
@@ -653,6 +1007,12 @@ const securityAcronyms=[
     "Mean Time Between Failures",
     "Average operating time between failures.",
     "Reliability planning."
+  ],
+  [
+    "MTD",
+    "Maximum Tolerable Downtime",
+    "Longest disruption an organization can tolerate.",
+    "Business impact analysis."
   ],
   [
     "MTTR",
@@ -685,16 +1045,34 @@ const securityAcronyms=[
     "Private-to-public address mapping."
   ],
   [
+    "NBAD",
+    "Network Behavior Anomaly Detection",
+    "Detects deviations from normal network activity.",
+    "Identify unusual flows."
+  ],
+  [
     "NDA",
     "Non-Disclosure Agreement",
     "Contract restricting disclosure.",
     "Protect confidential information."
   ],
   [
+    "NERC",
+    "North American Electric Reliability Corporation",
+    "Organization establishing bulk power reliability standards.",
+    "Critical infrastructure compliance."
+  ],
+  [
     "NFC",
     "Near Field Communication",
     "Short-range wireless communication.",
     "Contactless credentials."
+  ],
+  [
+    "NGFW",
+    "Next-Generation Firewall",
+    "Firewall incorporating application-aware inspection and additional controls.",
+    "Network threat prevention."
   ],
   [
     "NIDS",
@@ -721,6 +1099,12 @@ const securityAcronyms=[
     "Accurate log correlation."
   ],
   [
+    "NVD",
+    "National Vulnerability Database",
+    "US repository of vulnerability information.",
+    "CVE enrichment and CVSS."
+  ],
+  [
     "OAuth",
     "Open Authorization",
     "Delegated authorization framework; name commonly expanded this way.",
@@ -739,10 +1123,22 @@ const securityAcronyms=[
     "Federated authentication."
   ],
   [
+    "OOB",
+    "Out of Band",
+    "Communication through a separate channel.",
+    "Independent verification or management."
+  ],
+  [
     "OS",
     "Operating System",
     "Manages hardware and application execution.",
     "Hardening and patching."
+  ],
+  [
+    "OSI",
+    "Open Systems Interconnection",
+    "Seven-layer networking reference model.",
+    "Locate controls by network layer."
   ],
   [
     "OSINT",
@@ -763,6 +1159,24 @@ const securityAcronyms=[
     "Authenticator codes."
   ],
   [
+    "OU",
+    "Organizational Unit",
+    "Directory container for organizing objects.",
+    "Group Policy scope."
+  ],
+  [
+    "OVAL",
+    "Open Vulnerability and Assessment Language",
+    "Machine-readable language for system assessment.",
+    "SCAP component."
+  ],
+  [
+    "P2P",
+    "Peer to Peer",
+    "Network model where peers communicate directly.",
+    "Unmanaged file sharing."
+  ],
+  [
     "PaaS",
     "Platform as a Service",
     "Managed application runtime and platform.",
@@ -775,10 +1189,22 @@ const securityAcronyms=[
     "Vault and rotate administrator credentials."
   ],
   [
+    "PAM",
+    "Pluggable Authentication Modules",
+    "Modular authentication framework on Unix-like systems.",
+    "Linux authentication policy."
+  ],
+  [
     "PBQ",
     "Performance-Based Question",
     "Exam task requiring practical application.",
     "Match controls or analyze logs."
+  ],
+  [
+    "PCI",
+    "Payment Card Industry",
+    "Payment card industry context.",
+    "PCI DSS compliance."
   ],
   [
     "PCI DSS",
@@ -817,16 +1243,46 @@ const securityAcronyms=[
     "Privacy and data classification."
   ],
   [
+    "PIN",
+    "Personal Identification Number",
+    "Numeric authentication secret.",
+    "Something you know."
+  ],
+  [
+    "PKCS",
+    "Public-Key Cryptography Standards",
+    "Family of public-key cryptography specifications.",
+    "Key and certificate formats."
+  ],
+  [
     "PKI",
     "Public Key Infrastructure",
     "System of certificates, keys and trust authorities.",
     "Certificate-based authentication."
   ],
   [
+    "PKIX",
+    "Public Key Infrastructure X.509",
+    "Standards framework for X.509-based PKI.",
+    "Certificate validation."
+  ],
+  [
+    "PLC",
+    "Programmable Logic Controller",
+    "Industrial controller executing automation logic.",
+    "ICS safety and segmentation."
+  ],
+  [
     "PoC",
     "Proof of Concept",
     "Demonstration that a concept or vulnerability works.",
     "Validate findings safely."
+  ],
+  [
+    "POP",
+    "Post Office Protocol",
+    "Email retrieval protocol.",
+    "Prefer protected connections."
   ],
   [
     "PSK",
@@ -859,6 +1315,12 @@ const securityAcronyms=[
     "Not a substitute for backups."
   ],
   [
+    "RAM",
+    "Random Access Memory",
+    "Volatile working memory.",
+    "Collect before shutdown during forensics."
+  ],
+  [
     "RAT",
     "Remote Access Trojan",
     "Malware enabling remote control.",
@@ -875,6 +1337,18 @@ const securityAcronyms=[
     "Remote Code Execution",
     "Execution of code on a remote target.",
     "Critical vulnerability impact."
+  ],
+  [
+    "RDP",
+    "Remote Desktop Protocol",
+    "Remote graphical desktop access protocol.",
+    "Restrict exposure and require strong authentication."
+  ],
+  [
+    "REST",
+    "Representational State Transfer",
+    "Architectural style for networked APIs.",
+    "API access control."
   ],
   [
     "RFID",
@@ -901,16 +1375,34 @@ const securityAcronyms=[
     "Disaster recovery planning."
   ],
   [
+    "RTOS",
+    "Real-Time Operating System",
+    "Operating system designed for predictable timing.",
+    "Embedded and industrial systems."
+  ],
+  [
     "S/MIME",
     "Secure/Multipurpose Internet Mail Extensions",
     "Certificate-based email signing and encryption.",
     "Protect message contents."
   ],
   [
+    "SA",
+    "Security Association",
+    "Agreed security parameters for protected communication.",
+    "IPsec negotiation."
+  ],
+  [
     "SaaS",
     "Software as a Service",
     "Provider-hosted application.",
     "Customer manages users and data access."
+  ],
+  [
+    "SAE",
+    "Simultaneous Authentication of Equals",
+    "Password-authenticated key exchange used by WPA3-Personal.",
+    "Resists offline password guessing."
   ],
   [
     "SAML",
@@ -967,6 +1459,12 @@ const securityAcronyms=[
     "Integrate security throughout."
   ],
   [
+    "SDN",
+    "Software-Defined Networking",
+    "Separates network control from forwarding.",
+    "Centralized policy."
+  ],
+  [
     "SFTP",
     "SSH File Transfer Protocol",
     "File transfer over SSH.",
@@ -977,6 +1475,18 @@ const securityAcronyms=[
     "Secure Hash Algorithm",
     "Family of cryptographic hash functions.",
     "Integrity checks."
+  ],
+  [
+    "SHA256",
+    "Secure Hash Algorithm 256-bit",
+    "SHA-2 hash function producing a 256-bit digest.",
+    "Integrity verification."
+  ],
+  [
+    "SID",
+    "Security Identifier",
+    "Windows identifier for a security principal.",
+    "Access control and accounts."
   ],
   [
     "SIEM",
@@ -1015,10 +1525,22 @@ const securityAcronyms=[
     "Open relay and email security."
   ],
   [
+    "SMTPS",
+    "Simple Mail Transfer Protocol Secure",
+    "SMTP protected by implicit TLS.",
+    "Secure mail submission."
+  ],
+  [
     "SNMP",
     "Simple Network Management Protocol",
     "Monitors and manages network devices.",
     "Prefer authenticated encrypted SNMPv3."
+  ],
+  [
+    "SOAP",
+    "Simple Object Access Protocol",
+    "XML-based messaging protocol.",
+    "Web services security."
   ],
   [
     "SOAR",
@@ -1033,6 +1555,12 @@ const securityAcronyms=[
     "Alert triage."
   ],
   [
+    "SOHO",
+    "Small Office/Home Office",
+    "Small-scale office network environment.",
+    "Router hardening."
+  ],
+  [
     "SOP",
     "Standard Operating Procedure",
     "Documented repeatable process.",
@@ -1043,6 +1571,12 @@ const securityAcronyms=[
     "Statement of Work",
     "Defines work scope and deliverables.",
     "Vendor agreements."
+  ],
+  [
+    "SPAN",
+    "Switched Port Analyzer",
+    "Switch feature mirroring traffic to a monitoring port.",
+    "Network IDS visibility."
   ],
   [
     "SPF",
@@ -1087,10 +1621,34 @@ const securityAcronyms=[
     "Identity federation."
   ],
   [
+    "SSRF",
+    "Server-Side Request Forgery",
+    "Induces a server to make unintended requests.",
+    "Restrict access to internal services and metadata."
+  ],
+  [
+    "STIG",
+    "Security Technical Implementation Guide",
+    "DISA secure configuration guidance.",
+    "DoD system hardening."
+  ],
+  [
+    "SYN",
+    "Synchronize",
+    "TCP flag initiating sequence-number synchronization.",
+    "TCP handshake and SYN floods."
+  ],
+  [
     "TACACS+",
     "Terminal Access Controller Access-Control System Plus",
     "Centralized AAA protocol with separate functions.",
     "Network device administration."
+  ],
+  [
+    "TAP",
+    "Test Access Point",
+    "Device or mechanism copying network traffic for monitoring.",
+    "Passive network visibility."
   ],
   [
     "TCP",
@@ -1109,6 +1667,18 @@ const securityAcronyms=[
     "Transport Layer Security",
     "Cryptographic protection for communications.",
     "HTTPS and secure email."
+  ],
+  [
+    "TOCTOU",
+    "Time of Check to Time of Use",
+    "Race condition between validation and subsequent use.",
+    "Avoid non-atomic security checks."
+  ],
+  [
+    "Tor",
+    "The Onion Router",
+    "Anonymity network using layered routing.",
+    "Privacy and threat intelligence."
   ],
   [
     "TOTP",
@@ -1153,6 +1723,18 @@ const securityAcronyms=[
     "Change management."
   ],
   [
+    "UAV",
+    "Unmanned Aerial Vehicle",
+    "Aircraft operating without onboard pilot.",
+    "Physical security and surveillance."
+  ],
+  [
+    "UBA",
+    "User Behavior Analytics",
+    "Analyzes user activity for anomalies.",
+    "Compromised accounts."
+  ],
+  [
     "UDP",
     "User Datagram Protocol",
     "Connectionless transport protocol.",
@@ -1195,6 +1777,18 @@ const securityAcronyms=[
     "Removable media risks."
   ],
   [
+    "UTF",
+    "Unicode Transformation Format",
+    "Encoding family for Unicode text.",
+    "Input handling and canonicalization."
+  ],
+  [
+    "UTM",
+    "Unified Threat Management",
+    "Combines multiple network security functions.",
+    "Integrated firewall and filtering."
+  ],
+  [
     "VDI",
     "Virtual Desktop Infrastructure",
     "Centralized hosted desktops.",
@@ -1219,6 +1813,12 @@ const securityAcronyms=[
     "Vishing and voice security."
   ],
   [
+    "VPC",
+    "Virtual Private Cloud",
+    "Logically isolated cloud network.",
+    "Cloud segmentation."
+  ],
+  [
     "VPN",
     "Virtual Private Network",
     "Protected logical network connection.",
@@ -1229,6 +1829,18 @@ const securityAcronyms=[
     "Web Application Firewall",
     "Filters web application traffic.",
     "Mitigates common web attacks."
+  ],
+  [
+    "WAN",
+    "Wide Area Network",
+    "Network spanning geographically separated locations.",
+    "Branch connectivity."
+  ],
+  [
+    "WAP",
+    "Wireless Access Point",
+    "Device providing wireless network access.",
+    "Secure wireless configuration."
   ],
   [
     "WEP",
@@ -1243,16 +1855,40 @@ const securityAcronyms=[
     "Wireless access controls."
   ],
   [
+    "WMI",
+    "Windows Management Instrumentation",
+    "Windows management and instrumentation framework.",
+    "Administration and suspicious activity monitoring."
+  ],
+  [
     "WPA",
     "Wi-Fi Protected Access",
     "Wireless security protocol family.",
     "Prefer modern WPA3 where supported."
   ],
   [
+    "WPA2",
+    "Wi-Fi Protected Access 2",
+    "Wireless security generation commonly using AES-CCMP.",
+    "Prefer WPA3 when supported."
+  ],
+  [
+    "WPA3",
+    "Wi-Fi Protected Access 3",
+    "Modern wireless security generation.",
+    "SAE in personal mode."
+  ],
+  [
     "WPS",
     "Wi-Fi Protected Setup",
     "Simplifies wireless enrollment.",
     "PIN-based enrollment risks."
+  ],
+  [
+    "XCCDF",
+    "Extensible Configuration Checklist Description Format",
+    "Machine-readable security checklist format.",
+    "SCAP compliance assessment."
   ],
   [
     "XDR",
@@ -1267,10 +1903,22 @@ const securityAcronyms=[
     "SAML and XML parsing risks."
   ],
   [
+    "XSRF",
+    "Cross-Site Request Forgery",
+    "Alternate abbreviation for CSRF.",
+    "Unwanted authenticated browser requests."
+  ],
+  [
     "XSS",
     "Cross-Site Scripting",
     "Injection of script into web content.",
     "Output encoding and content security policy."
+  ],
+  [
+    "XXE",
+    "XML External Entity",
+    "XML parsing vulnerability involving external entities.",
+    "Disable unsafe external entity processing."
   ]
 ];
-function renderAcronyms(){return '<h1>Acronym reference</h1><div class="card"><p class="muted">Security+ SY0-701 reference. Source coverage is not yet exhaustive. Multiple meanings are listed separately.</p><label for="acronym-search">Search acronyms, names, meanings and context</label><input id="acronym-search" type="search" placeholder="e.g. RPO, encryption" oninput="filterAcronyms(this.value)" style="width:100%"><p id="acronym-count" aria-live="polite">'+securityAcronyms.length+' entries</p><div id="acronym-results">'+acronymCards(securityAcronyms)+'</div></div>'} function acronymCards(rows){return rows.map(r=>'<details class="topic"><summary><strong>'+esc(r[0])+'</strong> — '+esc(r[1])+'</summary><p><strong>Meaning:</strong> '+esc(r[2])+'</p><p><strong>Context:</strong> '+esc(r[3])+'</p></details>').join('')||'<p>No matching acronyms.</p>'} function filterAcronyms(value){const q=value.trim().toLowerCase();const rows=securityAcronyms.filter(r=>r.join(" ").toLowerCase().includes(q));document.getElementById("acronym-count").textContent=rows.length+" entries";document.getElementById("acronym-results").innerHTML=acronymCards(rows)}
+function renderAcronyms(){return '<h1>Acronym reference</h1><div class="card"><p class="muted">Security+ SY0-701 reference. Compared with indexed lesson slides and Messer question bank; full PDF coverage is not yet verified. Multiple meanings are listed separately.</p><label for="acronym-search">Search acronyms, names, meanings and context</label><input id="acronym-search" type="search" placeholder="e.g. RPO, encryption" oninput="filterAcronyms(this.value)" style="width:100%"><p id="acronym-count" aria-live="polite">'+securityAcronyms.length+' entries</p><div id="acronym-results">'+acronymCards(securityAcronyms)+'</div></div>'} function acronymCards(rows){return rows.map(r=>'<details class="topic"><summary><strong>'+esc(r[0])+'</strong> — '+esc(r[1])+'</summary><p><strong>Meaning:</strong> '+esc(r[2])+'</p><p><strong>Context:</strong> '+esc(r[3])+'</p></details>').join('')||'<p>No matching acronyms.</p>'} function filterAcronyms(value){const q=value.trim().toLowerCase();const rows=securityAcronyms.filter(r=>r.join(" ").toLowerCase().includes(q));document.getElementById("acronym-count").textContent=rows.length+" entries";document.getElementById("acronym-results").innerHTML=acronymCards(rows)}
