@@ -25,3 +25,5 @@ Repository is public. Do not publish restricted course content, private folder l
 
 - Objective review uses the latest scored answer per known question, with less than 75% marked for review and no scored answers marked as untested. Current question keys also resolve old regular history without rewriting it. Related textbook links are reading suggestions, not a complete objectives-to-course mapping. Review-only questions and standalone PBQs do not change the timed mock bank.
 - Security+ progress backups are versioned, local-only JSON and merge validated history and study marks. Regular and Messer histories stay separate. Backup does not carry active sessions, courses, private imports, credentials, or Drive data.
+
+- Security+ Acronyms is a static original glossary in scripts/acronyms.js; search covers all four fields and ambiguous terms have separate entries. No progress storage changes.
