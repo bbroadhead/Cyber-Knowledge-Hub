@@ -27,3 +27,5 @@ Repository is public. Do not publish restricted course content, private folder l
 - Security+ progress backups are versioned, local-only JSON and merge validated history and study marks. Regular and Messer histories stay separate. Backup does not carry active sessions, courses, private imports, credentials, or Drive data.
 
 - Security+ Acronyms is a static original glossary in scripts/acronyms.js; search covers all four fields and ambiguous terms have separate entries. No progress storage changes.
+
+- 2026-12-09: Added automatic Expand All / Collapse All controls for sibling native details groups in Security+ and hub content (34139d4). Controls follow manual disclosure changes and dynamic rendering; live browser testing pending.
