@@ -61,3 +61,5 @@ Read AGENTS.md and PROJECT_CONTEXT.md, compare latest commits against this check
 ## 2026-12-09 — Acronym reference checkpoint
 - Committed glossary (647f8088) and navigation (4a0f0e0f). 212 original entries; source completeness not verified. Browser and deployment tests not run.
 - Next: extract and compare all textbook, slide, Messer notes and practice exam acronyms, resolve missing entries and validate mobile/desktop rendering.
+
+- 2026-12-09: Expanded glossary to 320 entries after comparison with indexed lesson slides and published Messer question bank (3fbfade3). Full original PDF coverage and browser/deployment verification remain pending.
