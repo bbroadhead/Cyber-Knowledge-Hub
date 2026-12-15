@@ -217,6 +217,7 @@ function sourceLink(q){if(!q.lesson)return '';let path='materials/sy0-701_Lesson
 
 const KEY='secplus-hub-v1',SESSION_KEY='secplus-active-quiz-v1';let state;try{state=JSON.parse(localStorage.getItem(KEY))||{completed:{},flagged:{},history:[]}}catch{state={completed:{},flagged:{},history:[]}};state.history=Array.isArray(state.history)?state.history:[];state.completed=state.completed||{};state.flagged=state.flagged||{};let tab='dashboard',session=null;try{let saved=JSON.parse(localStorage.getItem(SESSION_KEY));if(saved&&Array.isArray(saved.questions)&&saved.questions.length&&Array.isArray(saved.answers)&&Number.isInteger(saved.index)&&saved.index>=0&&saved.index<saved.questions.length&&saved.questions.every(q=>q.type==='pbq'?Array.isArray(q.tasks)&&q.tasks.length&&q.tasks.every(t=>Array.isArray(t.choices)&&Number.isInteger(t.correct)&&t.correct>=0&&t.correct<t.choices.length):Array.isArray(q.options)&&q.options.some(o=>o.correct))){session=saved;tab='quiz'}else localStorage.removeItem(SESSION_KEY)}catch{try{localStorage.removeItem(SESSION_KEY)}catch{}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{alert('Local storage unavailable. Export your results before leaving.')}}function saveSession(){try{if(session)localStorage.setItem(SESSION_KEY,JSON.stringify(session));else localStorage.removeItem(SESSION_KEY)}catch{}}function el(id){return document.getElementById(id)}function pct(a,b){return b?Math.round(a/b*100):0}function allSub(){return domains.flatMap(d=>d.topics.flatMap(t=>t[1].map(s=>d.id+'|'+t[0]+'|'+s)))}function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function shuffle(a){let b=[...a];for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+try{const last=localStorage.getItem('cyber-hub-last-security-tab');if(last&&Array.from(document.querySelectorAll('[data-tab]')).some(b=>b.dataset.tab===last&&!b.disabled&&!b.hidden))tab=last}catch{}
 function navigate(t){tab=t;document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));render()}document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.tab)));
 function examPrepCard(){
  const missed=missedKeys().size,weak=weakness();
@@ -378,7 +379,7 @@ function loadMesserBank(){
  if(r&&validMesserBank({source:practiceExamPath,questions:r.questions})&&Array.isArray(r.review)&&Array.isArray(r.selected)&&Number.isInteger(r.index)&&r.index>=0&&r.index<=r.questions.length)messerRun=r;
 }
 
-function render(){if(session&&session.deadline&&Date.now()>=session.deadline){finishQuiz(true);return}document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));el('view').innerHTML=tab==='dashboard'?dashboard():tab==='study'?study():tab==='quiz'?quiz():tab==='messer'?messerQuiz():tab==='review'?objectiveReview():tab==='pbq'?renderPbqPractice():tab==='acronyms'?renderAcronyms():tab==='history'?history():results()}loadMesserBank();render();
+function render(){try{localStorage.setItem('cyber-hub-last-security-tab',tab)}catch{}if(session&&session.deadline&&Date.now()>=session.deadline){finishQuiz(true);return}document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));el('view').innerHTML=tab==='dashboard'?dashboard():tab==='study'?study():tab==='quiz'?quiz():tab==='messer'?messerQuiz():tab==='review'?objectiveReview():tab==='pbq'?renderPbqPractice():tab==='acronyms'?renderAcronyms():tab==='history'?history():results()}loadMesserBank();render();
 </script><script>
 (()=>{
 'use strict';
@@ -386,6 +387,7 @@ const root=document.getElementById('hub-extra'), nav=document.querySelector('[ar
 const key='cyber-hub-v1';let data={articles:[],questions:[],bookmarks:[],completed:[],history:[]};
 try{const saved=JSON.parse(localStorage.getItem(key));if(saved)data={...data,...saved}}catch{}
 let mode='security',sub='study',run=null,filter='',notice='';
+try{const last=localStorage.getItem('cyber-hub-last-section');if(last&&Array.from(document.querySelectorAll('[data-hub]')).some(b=>b.dataset.hub===last&&!b.disabled&&!b.hidden))mode=last;const lastSub=localStorage.getItem('cyber-hub-last-cnab-tab');if(['study','quiz','history'].includes(lastSub))sub=lastSub}catch{}
 const driveKey='cyber-hub-drive-sources-v1';
 let sources={cnab:'',kb:''};try{sources={...sources,...JSON.parse(localStorage.getItem(driveKey)||'{}')}}catch{}
 function validFolder(v){try{const u=new URL(v);return u.origin==='https://drive.google.com'&&/^\/drive\/(?:u\/\d+\/)?folders\/[A-Za-z0-9_-]+\/?$/.test(u.pathname)?u.origin+u.pathname:''}catch{return ''}}
@@ -473,6 +475,7 @@ function cnabClick(b){
 }
 
 function renderHub(){
+try{localStorage.setItem('cyber-hub-last-section',mode);if(mode==='cnab')localStorage.setItem('cyber-hub-last-cnab-tab',sub)}catch{}
 document.body.dataset.hubTheme=mode;
 const logo=document.querySelector(".brand-logo");logo.src=mode==="security"?"assets/sec-plus-logo.png":mode==="cnab"?"assets/cnab-logo.png":"assets/cyber-knowledge-hub-logo.png";logo.alt=mode==="security"?"Security+ logo":mode==="cnab"?"CNAB logo":"Cyber Knowledge Hub logo";
 nav.hidden=original.hidden=mode!=='security';root.hidden=mode==='security';
