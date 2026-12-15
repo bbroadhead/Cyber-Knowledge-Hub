@@ -6247,7 +6247,7 @@
     {
       "id": "cnab-q-262",
       "number": 262,
-      "type": "free_response",
+      "type": "multiple_choice",
       "question": "Which routing protocol has an AD of 200?",
       "options": [
         {
@@ -6256,7 +6256,7 @@
         },
         {
           "id": "B",
-          "text": "Interal BGP"
+          "text": "Internal BGP"
         },
         {
           "id": "C",
@@ -6271,7 +6271,9 @@
           "text": "IGRP"
         }
       ],
-      "correctOptionIds": [],
+      "correctOptionIds": [
+        "B"
+      ],
       "answer": "Internal BGP",
       "sourceAnswerToken": "Internal BGP"
     },
@@ -6577,7 +6579,7 @@
     {
       "id": "cnab-q-277",
       "number": 277,
-      "type": "free_response",
+      "type": "multiple_choice",
       "question": "Which routing protocol has an AD of 20?",
       "options": [
         {
@@ -6601,9 +6603,11 @@
           "text": "External BGP"
         }
       ],
-      "correctOptionIds": [],
-      "answer": "BGP",
-      "sourceAnswerToken": "BGP"
+      "correctOptionIds": [
+        "E"
+      ],
+      "answer": "External BGP",
+      "sourceAnswerToken": "External BGP"
     },
     {
       "id": "cnab-q-278",
